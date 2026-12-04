@@ -22,3 +22,4 @@ date,market,day_ahead_avg,real_time_avg,real_time_min,real_time_max
 2026-11-30,HB_HUBAVG,15.39,22.29,7.26,52.62
 2026-12-02,HB_HUBAVG,19.54,21.64,17.15,29.68
 2026-12-03,HB_HUBAVG,25.29,25.54,19.7,30.12
+2026-12-04,HB_HUBAVG,27.77,26.22,17.81,35.51
