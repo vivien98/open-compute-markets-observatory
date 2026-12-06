@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-05T21:18:59.656Z",
+ "generatedAt": "2026-12-06T21:20:02.655Z",
  "feeds": [
   {
    "id": "tokens",
    "label": "OpenRouter provider quotes",
    "url": "https://openrouter.ai/api/v1/models",
    "state": "live",
-   "asOf": "2026-12-05",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
-   "note": "8 models, 149 endpoints"
+   "asOf": "2026-12-06",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
+   "note": "8 models, 151 endpoints"
   },
   {
    "id": "gpu",
    "label": "Vast.ai marketplace asks",
    "url": "https://console.vast.ai/api/v0/bundles/",
    "state": "live",
-   "asOf": "2026-12-05",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
-   "note": "H100 $3.00 (29), H200 $4.27 (44), B200 $9.69 (7), B300 $10.54 (22), A100 $0.86 (106), L40S $0.73 (34), RTX 5090 $0.56 (64)"
+   "asOf": "2026-12-06",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
+   "note": "H100 $3.29 (28), H200 $4.20 (67), B200 $10.00 (14), B300 $10.30 (23), A100 $0.80 (109), L40S $0.73 (29), RTX 5090 $0.60 (64)"
   },
   {
    "id": "ladders",
@@ -25,7 +25,7 @@
    "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXH100MS",
    "state": "live",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
    "note": "H100: 9 months, H200: 9 months, B200: 9 months, A100: 9 months, RTX 5090: 9 months, DDR5 16Gb: 13 months"
   },
   {
@@ -34,7 +34,7 @@
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/260.json",
    "state": "live",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
    "note": "3.93%"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://fred.stlouisfed.org/",
    "state": "live",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
    "note": "11 series"
   },
   {
@@ -51,9 +51,9 @@
    "label": "ERCOT hub prices",
    "url": "https://www.ercot.com/api/1/services/read/dashboards/systemWidePrices.json",
    "state": "live",
-   "asOf": "2026-12-05",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
-   "note": "real-time $22.01/MWh, day-ahead avg $23.89"
+   "asOf": "2026-12-06",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
+   "note": "real-time $-3.32/MWh, day-ahead avg $13.85"
   },
   {
    "id": "twse",
@@ -61,7 +61,7 @@
    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
    "state": "live",
    "asOf": "2026-10",
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
    "note": "Hon Hai (Foxconn) +45.730399518079835%, TSMC +59.709757600700904%, Wistron +117.5572069759596%, Quanta +103.9601585472691%"
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.alphavantage.co/",
    "state": "needs-key",
    "asOf": null,
-   "fetchedAt": "2026-12-05T21:18:59.656Z",
+   "fetchedAt": "2026-12-06T21:20:02.655Z",
    "note": "set the ALPHAVANTAGE_API_KEY repository secret to enable"
   }
  ],
@@ -1224,6 +1224,10 @@
     [
      "2026-12-05",
      9.69
+    ],
+    [
+     "2026-12-06",
+     10
     ]
    ],
    "own": true
@@ -1329,6 +1333,10 @@
     [
      "2026-12-05",
      3.002
+    ],
+    [
+     "2026-12-06",
+     3.291
     ]
    ],
    "own": true
@@ -1434,6 +1442,10 @@
     [
      "2026-12-05",
      4.268
+    ],
+    [
+     "2026-12-06",
+     4.201
     ]
    ],
    "own": true
@@ -1538,6 +1550,10 @@
     ],
     [
      "2026-12-05",
+     0.2
+    ],
+    [
+     "2026-12-06",
      0.2
     ]
    ],
@@ -1644,6 +1660,10 @@
     [
      "2026-12-05",
      0.6
+    ],
+    [
+     "2026-12-06",
+     0.6
     ]
    ],
    "own": true
@@ -1749,6 +1769,10 @@
     [
      "2026-12-05",
      41
+    ],
+    [
+     "2026-12-06",
+     40
     ]
    ],
    "own": true
@@ -1858,6 +1882,10 @@
     [
      "2026-12-05",
      23.89
+    ],
+    [
+     "2026-12-06",
+     13.85
     ]
    ],
    "own": true
@@ -1963,6 +1991,10 @@
     [
      "2026-12-05",
      2.962
+    ],
+    [
+     "2026-12-06",
+     2.942
     ]
    ],
    "own": true
@@ -1973,10 +2005,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "points": [
-    [
-     "2025-10-31",
-     4.11
-    ],
     [
      "2025-11-03",
      4.13
@@ -3069,10 +3097,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
    "points": [
-    [
-     "2025-10-31",
-     1.02
-    ],
     [
      "2025-11-03",
      1.04
@@ -4226,10 +4250,6 @@
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "points": [
     [
-     "2025-10-31",
-     2.94
-    ],
-    [
      "2025-11-03",
      3.04
     ],
@@ -5381,10 +5401,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
    "points": [
-    [
-     "2025-10-31",
-     8.65
-    ],
     [
      "2025-11-03",
      8.85
@@ -6538,10 +6554,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXTAUS",
    "points": [
     [
-     "2025-10-31",
-     30.75
-    ],
-    [
      "2025-11-03",
      30.82
     ],
@@ -7605,10 +7617,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DEXKOUS",
    "points": [
-    [
-     "2025-10-31",
-     1428.37
-    ],
     [
      "2025-11-03",
      1430.65
@@ -8674,10 +8682,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
    "points": [
     [
-     "2025-10-31",
-     154.05
-    ],
-    [
      "2025-11-03",
      154.13
     ],
@@ -9741,10 +9745,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "points": [
-    [
-     "2025-10-31",
-     3.57
-    ],
     [
      "2025-11-03",
      3.37
@@ -11024,6 +11024,10 @@
     [
      "2026-12-05",
      0.856
+    ],
+    [
+     "2026-12-06",
+     0.802
     ]
    ],
    "own": true
@@ -11125,6 +11129,10 @@
     [
      "2026-12-05",
      10.539
+    ],
+    [
+     "2026-12-06",
+     10.302
     ]
    ],
    "own": true
@@ -11225,6 +11233,10 @@
     ],
     [
      "2026-12-05",
+     0.734
+    ],
+    [
+     "2026-12-06",
      0.734
     ]
    ],
@@ -11327,6 +11339,10 @@
     [
      "2026-12-05",
      0.561
+    ],
+    [
+     "2026-12-06",
+     0.601
     ]
    ],
    "own": true
@@ -11469,7 +11485,7 @@
   }
  },
  "tokens": {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "models": [
    {
     "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -11483,7 +11499,7 @@
      "from": "builder",
      "copies": 10
     },
-    "providers": 41,
+    "providers": 40,
     "timeOfDay": true,
     "endpoints": [
      {
@@ -11662,6 +11678,18 @@
       "input": 0.0784,
       "output": 0.2352,
       "cached": 0.002352,
+      "uptime": 93.33333333333333,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Relace",
+      "tag": "relace/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.08,
+      "output": 0.33,
+      "cached": 0.002,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -11751,18 +11779,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "Relace",
-      "tag": "relace/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.12,
-      "output": 0.5,
-      "cached": 0.003,
-      "uptime": 76.66666666666667,
-      "status": -2,
-      "timeOfDay": false
-     },
-     {
       "provider": "Fireworks",
       "tag": "fireworks/flex",
       "tier": "flex",
@@ -11794,7 +11810,7 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.003,
-      "uptime": 75,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -11877,7 +11893,7 @@
       "quant": "unknown",
       "input": 0.21,
       "output": 0.62,
-      "cached": 0.007,
+      "cached": 0.0105,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -11926,18 +11942,6 @@
       "input": 0.25,
       "output": 1,
       "cached": 0.005,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Krea",
-      "tag": "krea/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.29,
-      "output": 1.16,
-      "cached": 0.0068,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12111,6 +12115,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Crusoe",
+      "tag": "crusoe/fp8/fast",
+      "tier": "priority",
+      "quant": "fp8",
+      "input": 0.58,
+      "output": 2.4,
+      "cached": 0.014,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Together",
       "tag": "together/fast",
       "tier": "priority",
@@ -12181,7 +12197,7 @@
       "tier": null,
       "quant": "mxfp4",
       "input": 0.253,
-      "output": 8.8,
+      "output": 8.1,
       "cached": 0.18,
       "uptime": 100,
       "status": 0,
@@ -12207,19 +12223,7 @@
       "input": 1.2,
       "output": 9.35,
       "cached": 0.1,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Morph",
-      "tag": "morph/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 1.306,
-      "output": 8.55,
-      "cached": 0.163,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12231,6 +12235,18 @@
       "input": 1.34,
       "output": 6.7,
       "cached": 0.134,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Morph",
+      "tag": "morph/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 1.375,
+      "output": 9,
+      "cached": 0.172,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12255,7 +12271,7 @@
       "input": 1.75,
       "output": 10,
       "cached": 0.18,
-      "uptime": 100,
+      "uptime": 92.85714285714286,
       "status": 0,
       "timeOfDay": false
      },
@@ -12302,7 +12318,7 @@
       "quant": "mxfp4",
       "input": 1.8,
       "output": 9,
-      "cached": 0.198,
+      "cached": 0.207,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12314,7 +12330,7 @@
       "quant": "mxfp4",
       "input": 1.8,
       "output": 9,
-      "cached": 0.198,
+      "cached": 0.207,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12351,8 +12367,8 @@
       "input": 2,
       "output": 9.49,
       "cached": 0.2,
-      "uptime": 83.33333333333334,
-      "status": -2,
+      "uptime": 100,
+      "status": 0,
       "timeOfDay": false
      },
      {
@@ -12387,7 +12403,7 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -12483,7 +12499,7 @@
       "input": 2.3,
       "output": 11.5,
       "cached": 0.23,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -12495,7 +12511,7 @@
       "input": 2.5,
       "output": 12.5,
       "cached": 0.25,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12531,7 +12547,7 @@
       "input": 4,
       "output": 20,
       "cached": 0.2,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -12593,11 +12609,11 @@
       "tag": "chutes/mxfp4",
       "tier": null,
       "quant": "mxfp4",
-      "input": 0.595,
-      "output": 1.855,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
+      "input": 0.765,
+      "output": 2.385,
+      "cached": 0.038571,
+      "uptime": 69.23076923076923,
+      "status": -5,
       "timeOfDay": false
      },
      {
@@ -12608,6 +12624,18 @@
       "input": 0.8,
       "output": 2.5,
       "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Io Net",
+      "tag": "io-net/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.88,
+      "output": 2.64,
+      "cached": 0.0792,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12637,18 +12665,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "Io Net",
-      "tag": "io-net/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.9,
-      "output": 2.7,
-      "cached": 0.081,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "Wafer",
       "tag": "wafer/mxfp4",
       "tier": null,
@@ -12656,7 +12672,7 @@
       "input": 1,
       "output": 3,
       "cached": 0.03,
-      "uptime": 100,
+      "uptime": 91.66666666666666,
       "status": 0,
       "timeOfDay": false
      },
@@ -12716,7 +12732,7 @@
       "input": 1,
       "output": 3,
       "cached": 0.03,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12728,7 +12744,7 @@
       "input": 1,
       "output": 3,
       "cached": 0.03,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12781,7 +12797,7 @@
       "input": 0.06,
       "output": 0.35,
       "cached": 0.01,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -12817,7 +12833,7 @@
       "input": 0.15,
       "output": 0.45,
       "cached": 0.02,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -12829,7 +12845,7 @@
       "input": 0.15,
       "output": 0.47,
       "cached": 0.02,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12931,7 +12947,7 @@
      "from": "builder",
      "copies": 8
     },
-    "providers": 9,
+    "providers": 10,
     "timeOfDay": true,
     "endpoints": [
      {
@@ -12978,7 +12994,7 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.015,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13053,6 +13069,155 @@
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
+     },
+     {
+      "provider": "Venice",
+      "tag": "venice",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.1875,
+      "output": 0.75,
+      "cached": 0.01875,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     }
+    ]
+   },
+   {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "created": 1796350868,
+    "author": "qwen",
+    "list": {
+     "input": 0.06,
+     "output": 0.36,
+     "cached": 0.006,
+     "from": "mode",
+     "copies": 6
+    },
+    "providers": 8,
+    "timeOfDay": false,
+    "endpoints": [
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/flex",
+      "tier": "flex",
+      "quant": "fp8",
+      "input": 0.03,
+      "output": 0.18,
+      "cached": 0.0015,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Chutes",
+      "tag": "chutes/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.04,
+      "output": 0.25,
+      "cached": 0.003,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Venice",
+      "tag": "venice/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.04,
+      "output": 0.3,
+      "cached": null,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Makora",
+      "tag": "makora/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.006,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Featherless",
+      "tag": "featherless/bf16",
+      "tier": null,
+      "quant": "bf16",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.003,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.003,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Morph",
+      "tag": "morph/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.003,
+      "uptime": null,
+      "status": -5,
+      "timeOfDay": false
+     },
+     {
+      "provider": "AkashML",
+      "tag": "akashml/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.003,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Alibaba",
+      "tag": "alibaba",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.06,
+      "output": 0.36,
+      "cached": 0.003,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/fast",
+      "tier": "priority",
+      "quant": "fp8",
+      "input": 0.12,
+      "output": 0.72,
+      "cached": 0.006,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
      }
     ]
    },
@@ -13080,7 +13245,7 @@
       "output": 0.28,
       "cached": 0.0028,
       "uptime": 100,
-      "status": -2,
+      "status": 0,
       "timeOfDay": false
      },
      {
@@ -13103,7 +13268,7 @@
       "input": 0.14,
       "output": 0.28,
       "cached": 0.0028,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13170,131 +13335,6 @@
     ]
    },
    {
-    "id": "qwen/qwen4-35b-a3b",
-    "name": "Qwen: Qwen4 35B A3B",
-    "created": 1796350868,
-    "author": "qwen",
-    "list": {
-     "input": 0.06,
-     "output": 0.36,
-     "cached": 0.003,
-     "from": "mode",
-     "copies": 5
-    },
-    "providers": 7,
-    "timeOfDay": false,
-    "endpoints": [
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/flex",
-      "tier": "flex",
-      "quant": "fp8",
-      "input": 0.03,
-      "output": 0.18,
-      "cached": 0.0015,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Venice",
-      "tag": "venice/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.04,
-      "output": 0.3,
-      "cached": null,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Featherless",
-      "tag": "featherless/bf16",
-      "tier": null,
-      "quant": "bf16",
-      "input": 0.054,
-      "output": 0.324,
-      "cached": 0.0027,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Makora",
-      "tag": "makora/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.06,
-      "output": 0.36,
-      "cached": 0.003,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.06,
-      "output": 0.36,
-      "cached": 0.003,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Morph",
-      "tag": "morph/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.06,
-      "output": 0.36,
-      "cached": 0.003,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "AkashML",
-      "tag": "akashml/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.06,
-      "output": 0.36,
-      "cached": 0.003,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Alibaba",
-      "tag": "alibaba",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.06,
-      "output": 0.36,
-      "cached": 0.003,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/fast",
-      "tier": "priority",
-      "quant": "fp8",
-      "input": 0.12,
-      "output": 0.72,
-      "cached": 0.006,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     }
-    ]
-   },
-   {
     "id": "z-ai/glm-5.4",
     "name": "Z.ai: GLM 5.4",
     "created": 1796186836,
@@ -13317,7 +13357,7 @@
       "input": 1.2,
       "output": 4,
       "cached": 0.22,
-      "uptime": 60,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13398,89 +13438,89 @@
   ]
  },
  "gpu": {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "skus": [
    {
     "sku": "H100",
-    "offers": 29,
-    "gpus": 61,
-    "verifiedShare": 0.655,
-    "min": 1.68,
-    "p25": 2.002,
-    "median": 3.002,
-    "p75": 3.335,
+    "offers": 28,
+    "gpus": 52,
+    "verifiedShare": 0.786,
+    "min": 1.734,
+    "p25": 2.505,
+    "median": 3.291,
+    "p75": 3.466,
     "max": 4.667
    },
    {
     "sku": "H200",
-    "offers": 44,
-    "gpus": 107,
-    "verifiedShare": 0.75,
-    "min": 3.254,
-    "p25": 3.908,
-    "median": 4.268,
-    "p75": 4.878,
-    "max": 6.911
+    "offers": 67,
+    "gpus": 188,
+    "verifiedShare": 0.821,
+    "min": 3.291,
+    "p25": 3.705,
+    "median": 4.201,
+    "p75": 4.661,
+    "max": 6.313
    },
    {
     "sku": "B200",
-    "offers": 7,
-    "gpus": 15,
+    "offers": 14,
+    "gpus": 63,
     "verifiedShare": 1,
-    "min": 6.564,
-    "p25": 7.815,
-    "median": 9.69,
-    "p75": 10.94,
+    "min": 7.387,
+    "p25": 8.948,
+    "median": 10,
+    "p75": 10.001,
     "max": 11.885
    },
    {
     "sku": "B300",
-    "offers": 22,
-    "gpus": 96,
-    "verifiedShare": 0.636,
-    "min": 10.001,
+    "offers": 23,
+    "gpus": 94,
+    "verifiedShare": 1,
+    "min": 9.376,
     "p25": 10.001,
-    "median": 10.539,
-    "p75": 11.201,
-    "max": 11.877
+    "median": 10.302,
+    "p75": 11.276,
+    "max": 11.876
    },
    {
     "sku": "A100",
-    "offers": 106,
-    "gpus": 243,
-    "verifiedShare": 0.783,
-    "min": 0.374,
-    "p25": 0.645,
-    "median": 0.856,
-    "p75": 1.068,
+    "offers": 109,
+    "gpus": 255,
+    "verifiedShare": 0.844,
+    "min": 0.347,
+    "p25": 0.647,
+    "median": 0.802,
+    "p75": 1.067,
     "max": 1.623
    },
    {
     "sku": "L40S",
-    "offers": 34,
-    "gpus": 105,
-    "verifiedShare": 0.676,
+    "offers": 29,
+    "gpus": 93,
+    "verifiedShare": 0.552,
     "min": 0.467,
-    "p25": 0.602,
+    "p25": 0.603,
     "median": 0.734,
-    "p75": 0.848,
+    "p75": 0.801,
     "max": 0.87
    },
    {
     "sku": "RTX 5090",
     "offers": 64,
-    "gpus": 99,
-    "verifiedShare": 0.625,
-    "min": 0.401,
-    "p25": 0.495,
-    "median": 0.561,
-    "p75": 0.606,
-    "max": 0.936
+    "gpus": 89,
+    "verifiedShare": 0.578,
+    "min": 0.389,
+    "p25": 0.535,
+    "median": 0.601,
+    "p75": 0.67,
+    "max": 0.872
    }
   ]
  },
  "ladders": {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "curves": [
    {
     "ticker": "KXH100MS",
@@ -13491,12 +13531,12 @@
       "event": "KXH100MS-26DEC",
       "month": "2026-12",
       "median": {
-       "value": 2.962,
+       "value": 2.942,
        "censored": null
       },
-      "medianBid": 2.938,
-      "medianAsk": 2.989,
-      "mean": 2.99,
+      "medianBid": 2.922,
+      "medianAsk": 2.964,
+      "mean": 2.969,
       "volume": 12264,
       "openInterest": 4175,
       "quotedAt": "2026-11-30",
@@ -13510,7 +13550,7 @@
        {
         "k": 2.25,
         "bid": 0.96,
-        "ask": 0.99,
+        "ask": 1,
         "p": 0.975
        },
        {
@@ -13521,27 +13561,27 @@
        },
        {
         "k": 2.75,
-        "bid": 0.86,
-        "ask": 0.93,
-        "p": 0.895
+        "bid": 0.85,
+        "ask": 0.91,
+        "p": 0.88
        },
        {
         "k": 3,
-        "bid": 0.38,
-        "ask": 0.48,
-        "p": 0.43
+        "bid": 0.34,
+        "ask": 0.43,
+        "p": 0.385
        },
        {
         "k": 3.25,
-        "bid": 0.06,
-        "ask": 0.16,
-        "p": 0.11
+        "bid": 0.04,
+        "ask": 0.14,
+        "p": 0.09
        },
        {
         "k": 3.5,
-        "bid": 0.01,
+        "bid": 0,
         "ask": 0.05,
-        "p": 0.03
+        "p": 0.025
        },
        {
         "k": 3.75,
@@ -13561,69 +13601,69 @@
       "event": "KXH100MS-27JAN",
       "month": "2027-01",
       "median": {
-       "value": 3.167,
+       "value": 3.104,
        "censored": null
       },
-      "medianBid": 2.5,
-      "medianAsk": 3.636,
-      "mean": 3.24,
+      "medianBid": 2.682,
+      "medianAsk": 3.471,
+      "mean": 3.537,
       "volume": 8751,
       "openInterest": 2676,
       "quotedAt": "2026-11-30",
       "strikes": [
        {
         "k": 2,
-        "bid": 0.66,
+        "bid": 0.69,
         "ask": 0.99,
-        "p": 0.825
+        "p": 0.84
        },
        {
         "k": 2.25,
-        "bid": 0.61,
+        "bid": 0.64,
         "ask": 0.99,
-        "p": 0.8
+        "p": 0.815
        },
        {
         "k": 2.5,
-        "bid": 0.5,
+        "bid": 0.58,
         "ask": 0.96,
-        "p": 0.73
+        "p": 0.77
        },
        {
         "k": 2.75,
-        "bid": 0.44,
+        "bid": 0.47,
         "ask": 0.92,
-        "p": 0.68
+        "p": 0.695
        },
        {
         "k": 3,
-        "bid": 0.4,
-        "ask": 0.84,
-        "p": 0.62
+        "bid": 0.34,
+        "ask": 0.81,
+        "p": 0.575
        },
        {
         "k": 3.25,
         "bid": 0.14,
-        "ask": 0.74,
-        "p": 0.44
+        "ask": 0.65,
+        "p": 0.395
        },
        {
         "k": 3.5,
-        "bid": 0.08,
-        "ask": 0.56,
-        "p": 0.32
+        "bid": 0.07,
+        "ask": 0.48,
+        "p": 0.275
        },
        {
         "k": 3.75,
-        "bid": 0.03,
-        "ask": 0.45,
-        "p": 0.24
+        "bid": 0.02,
+        "ask": 0.4,
+        "p": 0.21
        },
        {
         "k": 4,
         "bid": 0.01,
-        "ask": 0.35,
-        "p": 0.18
+        "ask": 0.37,
+        "p": 0.19
        }
       ]
      },
@@ -13631,69 +13671,69 @@
       "event": "KXH100MS-27FEB",
       "month": "2027-02",
       "median": {
-       "value": 3.189,
+       "value": 3.15,
        "censored": null
       },
-      "medianBid": 2.417,
-      "medianAsk": 3.607,
-      "mean": 3.313,
+      "medianBid": 2.643,
+      "medianAsk": 3.646,
+      "mean": 3.504,
       "volume": 4932,
       "openInterest": 815,
       "quotedAt": "2026-11-30",
       "strikes": [
        {
         "k": 2,
-        "bid": 0.63,
-        "ask": 0.99,
-        "p": 0.81
-       },
-       {
-        "k": 2.25,
         "bid": 0.6,
         "ask": 0.99,
         "p": 0.795
        },
        {
-        "k": 2.5,
-        "bid": 0.45,
+        "k": 2.25,
+        "bid": 0.54,
         "ask": 0.99,
-        "p": 0.72
+        "p": 0.765
+       },
+       {
+        "k": 2.5,
+        "bid": 0.58,
+        "ask": 0.99,
+        "p": 0.765
        },
        {
         "k": 2.75,
-        "bid": 0.43,
+        "bid": 0.47,
         "ask": 0.97,
-        "p": 0.7
+        "p": 0.72
        },
        {
         "k": 3,
         "bid": 0.29,
-        "ask": 0.96,
-        "p": 0.625
+        "ask": 0.95,
+        "p": 0.62
        },
        {
         "k": 3.25,
         "bid": 0.16,
-        "ask": 0.76,
-        "p": 0.46
+        "ask": 0.68,
+        "p": 0.42
        },
        {
         "k": 3.5,
         "bid": 0.09,
-        "ask": 0.56,
-        "p": 0.325
+        "ask": 0.57,
+        "p": 0.33
        },
        {
         "k": 3.75,
-        "bid": 0.05,
-        "ask": 0.42,
-        "p": 0.235
+        "bid": 0.04,
+        "ask": 0.45,
+        "p": 0.245
        },
        {
         "k": 4,
-        "bid": 0.02,
-        "ask": 0.36,
-        "p": 0.19
+        "bid": 0.01,
+        "ask": 0.42,
+        "p": 0.215
        }
       ]
      },
@@ -13706,7 +13746,7 @@
       },
       "medianBid": 2,
       "medianAsk": 4,
-      "mean": 3.111,
+      "mean": 3.125,
       "volume": 2041,
       "openInterest": 399,
       "quotedAt": "2026-11-30",
@@ -13738,32 +13778,32 @@
        {
         "k": 3,
         "bid": 0,
-        "ask": 0.98,
-        "p": 0.49
+        "ask": 1,
+        "p": 0.5
        },
        {
         "k": 3.25,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 3.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 3.75,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 4,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        }
       ]
      },
@@ -13776,7 +13816,7 @@
       },
       "medianBid": 2,
       "medianAsk": 4,
-      "mean": 3.111,
+      "mean": 3.125,
       "volume": 756,
       "openInterest": 235,
       "quotedAt": "2026-11-30",
@@ -13795,7 +13835,7 @@
        },
        {
         "k": 2.5,
-        "bid": 0,
+        "bid": 0.02,
         "ask": 1,
         "p": 0.5
        },
@@ -13808,32 +13848,32 @@
        {
         "k": 3,
         "bid": 0,
-        "ask": 0.98,
-        "p": 0.49
+        "ask": 1,
+        "p": 0.5
        },
        {
         "k": 3.25,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 3.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 3.75,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 4,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        }
       ]
      },
@@ -13846,7 +13886,7 @@
       },
       "medianBid": 2,
       "medianAsk": 4,
-      "mean": 3.118,
+      "mean": 3.125,
       "volume": 1905,
       "openInterest": 605,
       "quotedAt": "2026-11-30",
@@ -13878,32 +13918,32 @@
        {
         "k": 3,
         "bid": 0,
-        "ask": 0.99,
-        "p": 0.495
+        "ask": 1,
+        "p": 0.5
        },
        {
         "k": 3.25,
         "bid": 0,
         "ask": 1,
-        "p": 0.495
+        "p": 0.5
        },
        {
         "k": 3.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.495
+        "p": 0.5
        },
        {
         "k": 3.75,
         "bid": 0,
         "ask": 1,
-        "p": 0.495
+        "p": 0.5
        },
        {
         "k": 4,
         "bid": 0,
         "ask": 1,
-        "p": 0.495
+        "p": 0.5
        }
       ]
      },
@@ -14152,14 +14192,14 @@
       "event": "KXH200MS-26DEC",
       "month": "2026-12",
       "median": {
-       "value": 6.226,
+       "value": 6.213,
        "censored": null
       },
-      "medianBid": 6.135,
-      "medianAsk": 6.319,
-      "mean": 6.1,
-      "volume": 26497,
-      "openInterest": 8555,
+      "medianBid": 6.047,
+      "medianAsk": 6.397,
+      "mean": 6.077,
+      "volume": 26759,
+      "openInterest": 8817,
       "quotedAt": "2026-11-30",
       "strikes": [
        {
@@ -14182,19 +14222,19 @@
        },
        {
         "k": 3,
-        "bid": 0.87,
+        "bid": 0.88,
         "ask": 1,
         "p": 0.875
        },
        {
         "k": 3.5,
-        "bid": 0.84,
+        "bid": 0.86,
         "ask": 1,
         "p": 0.875
        },
        {
         "k": 4,
-        "bid": 0.8,
+        "bid": 0.82,
         "ask": 1,
         "p": 0.875
        },
@@ -14206,33 +14246,33 @@
        },
        {
         "k": 5,
-        "bid": 0.76,
+        "bid": 0.85,
         "ask": 0.99,
         "p": 0.875
        },
        {
         "k": 5.5,
         "bid": 0.77,
-        "ask": 0.93,
-        "p": 0.85
+        "ask": 0.95,
+        "p": 0.86
        },
        {
         "k": 6,
-        "bid": 0.6,
+        "bid": 0.53,
         "ask": 0.73,
-        "p": 0.665
+        "p": 0.63
        },
        {
         "k": 6.5,
-        "bid": 0.23,
-        "ask": 0.37,
-        "p": 0.3
+        "bid": 0.21,
+        "ask": 0.44,
+        "p": 0.325
        },
        {
         "k": 7,
-        "bid": 0.1,
-        "ask": 0.22,
-        "p": 0.16
+        "bid": 0.02,
+        "ask": 0.28,
+        "p": 0.15
        },
        {
         "k": 7.5,
@@ -14249,14 +14289,14 @@
        {
         "k": 8.5,
         "bid": 0,
-        "ask": 0.18,
+        "ask": 0.25,
         "p": 0.09
        },
        {
         "k": 9,
         "bid": 0,
-        "ask": 0.22,
-        "p": 0.09
+        "ask": 0.11,
+        "p": 0.055
        },
        {
         "k": 9.5,
@@ -14279,13 +14319,13 @@
        {
         "k": 11,
         "bid": 0,
-        "ask": 0.11,
+        "ask": 0.13,
         "p": 0.055
        },
        {
         "k": 11.5,
         "bid": 0,
-        "ask": 0.11,
+        "ask": 0.12,
         "p": 0.055
        }
       ]
@@ -14298,8 +14338,8 @@
        "censored": null
       },
       "medianBid": 1.713,
-      "medianAsk": 7.467,
-      "mean": 5.834,
+      "medianAsk": 7.458,
+      "mean": 326510972984366.1,
       "volume": 43044,
       "openInterest": 12918,
       "quotedAt": "2026-11-30",
@@ -14348,81 +14388,81 @@
        },
        {
         "k": 5,
-        "bid": 0.55,
+        "bid": 0.54,
         "ask": 0.99,
         "p": 0.495
        },
        {
         "k": 5.5,
-        "bid": 0.57,
+        "bid": 0.56,
         "ask": 0.94,
         "p": 0.495
        },
        {
         "k": 6,
         "bid": 0.38,
-        "ask": 0.95,
+        "ask": 0.87,
         "p": 0.495
        },
        {
         "k": 6.5,
-        "bid": 0.28,
-        "ask": 0.8,
+        "bid": 0.19,
+        "ask": 0.86,
         "p": 0.495
        },
        {
         "k": 7,
         "bid": 0.15,
-        "ask": 0.64,
-        "p": 0.395
+        "ask": 0.61,
+        "p": 0.38
        },
        {
         "k": 7.5,
-        "bid": 0.08,
+        "bid": 0.07,
         "ask": 0.49,
-        "p": 0.285
+        "p": 0.28
        },
        {
         "k": 8,
         "bid": 0.03,
-        "ask": 0.39,
-        "p": 0.21
+        "ask": 0.4,
+        "p": 0.215
        },
        {
         "k": 8.5,
         "bid": 0.02,
-        "ask": 0.41,
-        "p": 0.21
+        "ask": 0.42,
+        "p": 0.215
        },
        {
         "k": 9,
         "bid": 0.02,
-        "ask": 0.38,
-        "p": 0.2
+        "ask": 0.34,
+        "p": 0.18
        },
        {
         "k": 9.5,
         "bid": 0.01,
-        "ask": 0.35,
-        "p": 0.18
+        "ask": 0.28,
+        "p": 0.145
        },
        {
         "k": 10,
         "bid": 0,
         "ask": 0.33,
-        "p": 0.165
+        "p": 0.145
        },
        {
         "k": 10.5,
         "bid": 0,
         "ask": 0.31,
-        "p": 0.155
+        "p": 0.145
        },
        {
         "k": 11,
         "bid": 0,
-        "ask": 0.28,
-        "p": 0.14
+        "ask": 0.29,
+        "p": 0.145
        }
       ]
      },
@@ -14448,14 +14488,14 @@
        },
        {
         "k": 2,
-        "bid": 0.72,
+        "bid": 0,
         "ask": 1,
         "p": 0.5
        },
        {
         "k": 2.5,
         "bid": 0.69,
-        "ask": 1,
+        "ask": 0.99,
         "p": 0.5
        },
        {
@@ -14466,7 +14506,7 @@
        },
        {
         "k": 3.5,
-        "bid": 0.72,
+        "bid": 0.71,
         "ask": 0.99,
         "p": 0.495
        },
@@ -14478,13 +14518,13 @@
        },
        {
         "k": 4.5,
-        "bid": 0.57,
+        "bid": 0.65,
         "ask": 0.99,
         "p": 0.495
        },
        {
         "k": 5,
-        "bid": 0.55,
+        "bid": 0.54,
         "ask": 0.99,
         "p": 0.495
        },
@@ -14496,14 +14536,14 @@
        },
        {
         "k": 6,
-        "bid": 0,
-        "ask": 0.99,
+        "bid": 0.47,
+        "ask": 0.96,
         "p": 0.435
        },
        {
         "k": 6.5,
-        "bid": 0.22,
-        "ask": 0.94,
+        "bid": 0.21,
+        "ask": 0.96,
         "p": 0.435
        }
       ]
@@ -14517,7 +14557,7 @@
       },
       "medianBid": 1.5,
       "medianAsk": 11.5,
-      "mean": 6.541,
+      "mean": 6.384,
       "volume": 18476,
       "openInterest": 3903,
       "quotedAt": "2026-11-30",
@@ -14566,13 +14606,13 @@
        },
        {
         "k": 5,
-        "bid": 0,
+        "bid": 0.06,
         "ask": 0.99,
         "p": 0.495
        },
        {
         "k": 5.5,
-        "bid": 0.02,
+        "bid": 0,
         "ask": 1,
         "p": 0.495
        },
@@ -14585,68 +14625,68 @@
        {
         "k": 6.5,
         "bid": 0.42,
-        "ask": 0.94,
+        "ask": 0.97,
         "p": 0.485
        },
        {
         "k": 7,
         "bid": 0.01,
-        "ask": 0.92,
-        "p": 0.465
+        "ask": 0.86,
+        "p": 0.435
        },
        {
         "k": 7.5,
         "bid": 0.01,
-        "ask": 0.97,
-        "p": 0.465
+        "ask": 0.92,
+        "p": 0.435
        },
        {
         "k": 8,
         "bid": 0.01,
-        "ask": 0.93,
-        "p": 0.465
+        "ask": 0.87,
+        "p": 0.435
        },
        {
         "k": 8.5,
         "bid": 0.01,
         "ask": 0.97,
-        "p": 0.465
+        "p": 0.435
        },
        {
         "k": 9,
         "bid": 0.01,
-        "ask": 0.98,
-        "p": 0.465
+        "ask": 0.99,
+        "p": 0.435
        },
        {
         "k": 9.5,
         "bid": 0.01,
-        "ask": 0.98,
-        "p": 0.465
+        "ask": 0.99,
+        "p": 0.435
        },
        {
         "k": 10,
         "bid": 0.01,
-        "ask": 0.98,
-        "p": 0.465
+        "ask": 0.99,
+        "p": 0.435
        },
        {
         "k": 10.5,
         "bid": 0.01,
-        "ask": 0.98,
-        "p": 0.465
+        "ask": 0.99,
+        "p": 0.435
        },
        {
         "k": 11,
         "bid": 0.01,
-        "ask": 0.98,
-        "p": 0.465
+        "ask": 0.99,
+        "p": 0.435
        },
        {
         "k": 11.5,
         "bid": 0.02,
         "ask": 0.98,
-        "p": 0.465
+        "p": 0.435
        }
       ]
      },
@@ -14714,14 +14754,14 @@
        },
        {
         "k": 5.5,
-        "bid": 0.02,
+        "bid": 0,
         "ask": 1,
         "p": 0.495
        },
        {
         "k": 6,
         "bid": 0.01,
-        "ask": 0.99,
+        "ask": 1,
         "p": 0.495
        },
        {
@@ -14778,7 +14818,7 @@
        },
        {
         "k": 4,
-        "bid": 0,
+        "bid": 0.08,
         "ask": 0.95,
         "p": 0.41
        },
@@ -14796,14 +14836,14 @@
        },
        {
         "k": 5.5,
-        "bid": 0.02,
+        "bid": 0,
         "ask": 1,
         "p": 0.41
        },
        {
         "k": 6,
         "bid": 0.01,
-        "ask": 0.99,
+        "ask": 1,
         "p": 0.41
        },
        {
@@ -15071,12 +15111,12 @@
       "event": "KXB200MS-26DEC",
       "month": "2026-12",
       "median": {
-       "value": 8.771,
+       "value": 8.82,
        "censored": null
       },
-      "medianBid": 8.361,
-      "medianAsk": 8.911,
-      "mean": 9.022,
+      "medianBid": 8.429,
+      "medianAsk": 9.056,
+      "mean": 9.121,
       "volume": 26602,
       "openInterest": 6850,
       "quotedAt": "2026-12-03",
@@ -15155,75 +15195,75 @@
        },
        {
         "k": 6.5,
-        "bid": 0.86,
+        "bid": 0.87,
         "ask": 1,
-        "p": 0.93
+        "p": 0.935
        },
        {
         "k": 7,
-        "bid": 0.84,
+        "bid": 0.83,
         "ask": 0.99,
-        "p": 0.915
+        "p": 0.91
        },
        {
         "k": 7.5,
-        "bid": 0.8,
+        "bid": 0.79,
         "ask": 0.99,
-        "p": 0.895
+        "p": 0.89
        },
        {
         "k": 8,
-        "bid": 0.63,
+        "bid": 0.62,
         "ask": 0.99,
-        "p": 0.81
+        "p": 0.805
        },
        {
         "k": 8.5,
-        "bid": 0.45,
-        "ask": 0.87,
+        "bid": 0.48,
+        "ask": 0.84,
         "p": 0.66
        },
        {
         "k": 9,
         "bid": 0.31,
-        "ask": 0.42,
-        "p": 0.365
+        "ask": 0.51,
+        "p": 0.41
        },
        {
         "k": 9.5,
         "bid": 0.01,
-        "ask": 0.38,
-        "p": 0.195
+        "ask": 0.42,
+        "p": 0.215
        },
        {
         "k": 10,
-        "bid": 0.01,
-        "ask": 0.27,
-        "p": 0.14
+        "bid": 0,
+        "ask": 0.32,
+        "p": 0.16
        },
        {
         "k": 10.5,
         "bid": 0,
-        "ask": 0.28,
-        "p": 0.14
+        "ask": 0.26,
+        "p": 0.13
        },
        {
         "k": 11,
         "bid": 0,
-        "ask": 0.23,
-        "p": 0.115
+        "ask": 0.21,
+        "p": 0.105
        },
        {
         "k": 11.5,
         "bid": 0,
-        "ask": 0.2,
-        "p": 0.1
+        "ask": 0.18,
+        "p": 0.09
        },
        {
         "k": 12,
         "bid": 0,
-        "ask": 0.17,
-        "p": 0.085
+        "ask": 0.16,
+        "p": 0.08
        }
       ]
      },
@@ -15231,13 +15271,13 @@
       "event": "KXB200MS-27JAN",
       "month": "2027-01",
       "median": {
-       "value": 8.54,
+       "value": 8.536,
        "censored": null
       },
-      "medianBid": 8.367,
-      "medianAsk": 8.7,
-      "mean": 8.645,
-      "volume": 23168,
+      "medianBid": 8.357,
+      "medianAsk": 8.714,
+      "mean": 8.696,
+      "volume": 23308,
       "openInterest": 5289,
       "quotedAt": "2026-12-03",
       "strikes": [
@@ -15297,15 +15337,15 @@
        },
        {
         "k": 7.5,
-        "bid": 0.77,
-        "ask": 0.87,
-        "p": 0.82
+        "bid": 0.76,
+        "ask": 0.86,
+        "p": 0.81
        },
        {
         "k": 8,
-        "bid": 0.61,
-        "ask": 0.71,
-        "p": 0.66
+        "bid": 0.6,
+        "ask": 0.7,
+        "p": 0.65
        },
        {
         "k": 8.5,
@@ -15315,15 +15355,15 @@
        },
        {
         "k": 9,
-        "bid": 0.36,
-        "ask": 0.41,
-        "p": 0.385
+        "bid": 0.32,
+        "ask": 0.42,
+        "p": 0.37
        },
        {
         "k": 9.5,
         "bid": 0.23,
-        "ask": 0.28,
-        "p": 0.255
+        "ask": 0.33,
+        "p": 0.28
        },
        {
         "k": 10,
@@ -15340,14 +15380,14 @@
        {
         "k": 11,
         "bid": 0.01,
-        "ask": 0.1,
-        "p": 0.055
+        "ask": 0.09,
+        "p": 0.05
        },
        {
         "k": 11.5,
         "bid": 0.01,
-        "ask": 0.08,
-        "p": 0.045
+        "ask": 0.07,
+        "p": 0.04
        },
        {
         "k": 12,
@@ -15361,12 +15401,12 @@
       "event": "KXB200MS-27FEB",
       "month": "2027-02",
       "median": {
-       "value": 8.7,
+       "value": 8.636,
        "censored": null
       },
-      "medianBid": 8.462,
-      "medianAsk": 8.909,
-      "mean": 8.899,
+      "medianBid": 8.423,
+      "medianAsk": 8.833,
+      "mean": 8.878,
       "volume": 22555,
       "openInterest": 6564,
       "quotedAt": "2026-12-03",
@@ -15427,63 +15467,63 @@
        },
        {
         "k": 7.5,
-        "bid": 0.74,
+        "bid": 0.73,
         "ask": 0.81,
-        "p": 0.775
+        "p": 0.77
        },
        {
         "k": 8,
-        "bid": 0.62,
-        "ask": 0.72,
-        "p": 0.67
+        "bid": 0.61,
+        "ask": 0.71,
+        "p": 0.66
        },
        {
         "k": 8.5,
-        "bid": 0.49,
-        "ask": 0.59,
-        "p": 0.54
+        "bid": 0.48,
+        "ask": 0.58,
+        "p": 0.53
        },
        {
         "k": 9,
-        "bid": 0.4,
-        "ask": 0.48,
-        "p": 0.44
+        "bid": 0.38,
+        "ask": 0.46,
+        "p": 0.42
        },
        {
         "k": 9.5,
-        "bid": 0.27,
-        "ask": 0.37,
-        "p": 0.32
+        "bid": 0.25,
+        "ask": 0.35,
+        "p": 0.3
        },
        {
         "k": 10,
-        "bid": 0.19,
-        "ask": 0.29,
-        "p": 0.24
+        "bid": 0.17,
+        "ask": 0.27,
+        "p": 0.22
        },
        {
         "k": 10.5,
-        "bid": 0.12,
-        "ask": 0.22,
-        "p": 0.17
+        "bid": 0.11,
+        "ask": 0.21,
+        "p": 0.16
        },
        {
         "k": 11,
-        "bid": 0.08,
-        "ask": 0.18,
-        "p": 0.13
+        "bid": 0.07,
+        "ask": 0.17,
+        "p": 0.12
        },
        {
         "k": 11.5,
-        "bid": 0.03,
-        "ask": 0.13,
-        "p": 0.08
+        "bid": 0.02,
+        "ask": 0.12,
+        "p": 0.07
        },
        {
         "k": 12,
         "bid": 0.02,
-        "ask": 0.11,
-        "p": 0.065
+        "ask": 0.1,
+        "p": 0.06
        }
       ]
      },
@@ -15569,14 +15609,14 @@
        },
        {
         "k": 8.5,
-        "bid": 0.02,
+        "bid": 0.01,
         "ask": 1,
         "p": 0.465
        },
        {
         "k": 9,
         "bid": 0,
-        "ask": 0.97,
+        "ask": 1,
         "p": 0.465
        },
        {
@@ -15626,7 +15666,7 @@
       },
       "medianBid": 3,
       "medianAsk": 12,
-      "mean": 7.639,
+      "mean": 7.658,
       "volume": 9493,
       "openInterest": 2020,
       "quotedAt": "2026-12-03",
@@ -15706,44 +15746,44 @@
        {
         "k": 9,
         "bid": 0,
-        "ask": 0.97,
-        "p": 0.485
+        "ask": 1,
+        "p": 0.49
        },
        {
         "k": 9.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        },
        {
         "k": 10,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        },
        {
         "k": 10.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        },
        {
         "k": 11,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        },
        {
         "k": 11.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        },
        {
         "k": 12,
         "bid": 0,
         "ask": 1,
-        "p": 0.485
+        "p": 0.49
        }
       ]
      },
@@ -16164,13 +16204,13 @@
       "event": "KXA100MS-26DEC",
       "month": "2026-12",
       "median": {
-       "value": 0.921,
+       "value": 0.878,
        "censored": null
       },
-      "medianBid": 0.906,
-      "medianAsk": 0.937,
-      "mean": 0.966,
-      "volume": 4931,
+      "medianBid": 0.871,
+      "medianAsk": 0.886,
+      "mean": 0.909,
+      "volume": 4934,
       "openInterest": 2606,
       "quotedAt": "2026-11-30",
       "strikes": [
@@ -16188,9 +16228,9 @@
        },
        {
         "k": 1,
-        "bid": 0.23,
-        "ask": 0.33,
-        "p": 0.28
+        "bid": 0.02,
+        "ask": 0.08,
+        "p": 0.05
        },
        {
         "k": 1.25,
@@ -16222,12 +16262,12 @@
       "event": "KXA100MS-27JAN",
       "month": "2027-01",
       "median": {
-       "value": 0.964,
+       "value": 0.908,
        "censored": null
       },
-      "medianBid": 0.943,
-      "medianAsk": 0.986,
-      "mean": 1.001,
+      "medianBid": 0.893,
+      "medianAsk": 0.924,
+      "mean": 0.95,
       "volume": 3354,
       "openInterest": 860,
       "quotedAt": "2026-11-30",
@@ -16240,27 +16280,27 @@
        },
        {
         "k": 0.75,
-        "bid": 0.94,
+        "bid": 0.93,
         "ask": 1,
-        "p": 0.97
+        "p": 0.965
        },
        {
         "k": 1,
-        "bid": 0.37,
-        "ask": 0.47,
-        "p": 0.42
+        "bid": 0.18,
+        "ask": 0.28,
+        "p": 0.23
        },
        {
         "k": 1.25,
         "bid": 0.01,
-        "ask": 0.06,
-        "p": 0.035
+        "ask": 0.05,
+        "p": 0.03
        },
        {
         "k": 1.5,
-        "bid": 0.01,
+        "bid": 0,
         "ask": 0.05,
-        "p": 0.03
+        "p": 0.025
        },
        {
         "k": 1.75,
@@ -16280,12 +16320,12 @@
       "event": "KXA100MS-27FEB",
       "month": "2027-02",
       "median": {
-       "value": 0.958,
+       "value": 0.913,
        "censored": null
       },
-      "medianBid": 0.936,
-      "medianAsk": 0.981,
-      "mean": 0.999,
+      "medianBid": 0.894,
+      "medianAsk": 0.932,
+      "mean": 0.954,
       "volume": 1837,
       "openInterest": 1030,
       "quotedAt": "2026-11-30",
@@ -16298,27 +16338,27 @@
        },
        {
         "k": 0.75,
-        "bid": 0.91,
-        "ask": 0.99,
-        "p": 0.95
+        "bid": 0.88,
+        "ask": 0.98,
+        "p": 0.93
        },
        {
         "k": 1,
-        "bid": 0.36,
-        "ask": 0.46,
-        "p": 0.41
+        "bid": 0.22,
+        "ask": 0.32,
+        "p": 0.27
        },
        {
         "k": 1.25,
         "bid": 0.01,
-        "ask": 0.1,
-        "p": 0.055
+        "ask": 0.07,
+        "p": 0.04
        },
        {
         "k": 1.5,
-        "bid": 0.01,
+        "bid": 0,
         "ask": 0.05,
-        "p": 0.03
+        "p": 0.025
        },
        {
         "k": 1.75,
@@ -16342,8 +16382,8 @@
        "censored": null
       },
       "medianBid": 0.5,
-      "medianAsk": 1.895,
-      "mean": 1.197,
+      "medianAsk": 1.897,
+      "mean": 1.207,
       "volume": 1697,
       "openInterest": 911,
       "quotedAt": "2026-11-30",
@@ -16363,26 +16403,26 @@
        {
         "k": 1,
         "bid": 0,
-        "ask": 0.98,
-        "p": 0.49
+        "ask": 1,
+        "p": 0.5
        },
        {
         "k": 1.25,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 1.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 1.75,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 2,
@@ -16400,8 +16440,8 @@
        "censored": null
       },
       "medianBid": 0.5,
-      "medianAsk": 1.9,
-      "mean": 1.202,
+      "medianAsk": 1.902,
+      "mean": 1.212,
       "volume": 1302,
       "openInterest": 791,
       "quotedAt": "2026-11-30",
@@ -16421,26 +16461,26 @@
        {
         "k": 1,
         "bid": 0,
-        "ask": 0.98,
-        "p": 0.49
+        "ask": 1,
+        "p": 0.5
        },
        {
         "k": 1.25,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 1.5,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 1.75,
         "bid": 0,
         "ask": 1,
-        "p": 0.49
+        "p": 0.5
        },
        {
         "k": 2,
@@ -16479,7 +16519,7 @@
        {
         "k": 1,
         "bid": 0,
-        "ask": 0.98,
+        "ask": 1,
         "p": 0.095
        },
        {
@@ -16711,12 +16751,12 @@
       "event": "KXRTX5090MS-26DEC",
       "month": "2026-12",
       "median": {
-       "value": 0.628,
+       "value": 0.627,
        "censored": null
       },
       "medianBid": 0.62,
-      "medianAsk": 0.636,
-      "mean": 0.666,
+      "medianAsk": 0.634,
+      "mean": 0.665,
       "volume": 58720,
       "openInterest": 18769,
       "quotedAt": "2026-11-30",
@@ -16736,8 +16776,8 @@
        {
         "k": 0.75,
         "bid": 0.01,
-        "ask": 0.08,
-        "p": 0.045
+        "ask": 0.07,
+        "p": 0.04
        },
        {
         "k": 1,
@@ -16775,12 +16815,12 @@
       "event": "KXRTX5090MS-27JAN",
       "month": "2027-01",
       "median": {
-       "value": 0.65,
+       "value": 0.646,
        "censored": null
       },
-      "medianBid": 0.638,
-      "medianAsk": 0.662,
-      "mean": 0.696,
+      "medianBid": 0.634,
+      "medianAsk": 0.658,
+      "mean": 0.691,
       "volume": 20523,
       "openInterest": 2847,
       "quotedAt": "2026-11-30",
@@ -16799,9 +16839,9 @@
        },
        {
         "k": 0.75,
-        "bid": 0.15,
-        "ask": 0.23,
-        "p": 0.19
+        "bid": 0.13,
+        "ask": 0.21,
+        "p": 0.17
        },
        {
         "k": 1,
@@ -16839,12 +16879,12 @@
       "event": "KXRTX5090MS-27FEB",
       "month": "2027-02",
       "median": {
-       "value": 0.646,
+       "value": 0.644,
        "censored": null
       },
-      "medianBid": 0.632,
-      "medianAsk": 0.66,
-      "mean": 0.692,
+      "medianBid": 0.63,
+      "medianAsk": 0.658,
+      "mean": 0.689,
       "volume": 28656,
       "openInterest": 4285,
       "quotedAt": "2026-11-30",
@@ -16852,14 +16892,14 @@
        {
         "k": 0.5,
         "bid": 0.89,
-        "ask": 0.96,
-        "p": 0.925
+        "ask": 0.98,
+        "p": 0.935
        },
        {
         "k": 0.75,
-        "bid": 0.15,
-        "ask": 0.24,
-        "p": 0.195
+        "bid": 0.14,
+        "ask": 0.22,
+        "p": 0.18
        },
        {
         "k": 1,
@@ -16901,7 +16941,7 @@
        "censored": null
       },
       "medianBid": 0.5,
-      "medianAsk": 1.405,
+      "medianAsk": 1.404,
       "mean": 1.358,
       "volume": 41901,
       "openInterest": 5740,
@@ -16916,7 +16956,7 @@
        {
         "k": 0.75,
         "bid": 0.46,
-        "ask": 0.91,
+        "ask": 0.9,
         "p": 0.5
        },
        {
@@ -17765,7 +17805,7 @@
       },
       "medianBid": 57.583,
       "medianAsk": 58.25,
-      "mean": 58.066,
+      "mean": 58.082,
       "volume": 2198,
       "openInterest": 1344,
       "quotedAt": "2026-12-03",
@@ -17838,9 +17878,9 @@
        },
        {
         "k": 51.25,
-        "bid": 0.93,
+        "bid": 0.94,
         "ask": 0.99,
-        "p": 0.96
+        "p": 0.965
        },
        {
         "k": 51.5,
@@ -17850,9 +17890,9 @@
        },
        {
         "k": 51.75,
-        "bid": 0.92,
+        "bid": 0.93,
         "ask": 0.99,
-        "p": 0.955
+        "p": 0.96
        },
        {
         "k": 52,
@@ -17862,9 +17902,9 @@
        },
        {
         "k": 52.25,
-        "bid": 0.9,
+        "bid": 0.91,
         "ask": 0.99,
-        "p": 0.945
+        "p": 0.95
        },
        {
         "k": 52.5,
@@ -17880,15 +17920,15 @@
        },
        {
         "k": 53,
-        "bid": 0.87,
-        "ask": 0.96,
-        "p": 0.915
+        "bid": 0.88,
+        "ask": 0.97,
+        "p": 0.925
        },
        {
         "k": 53.25,
-        "bid": 0.86,
-        "ask": 0.95,
-        "p": 0.905
+        "bid": 0.87,
+        "ask": 0.96,
+        "p": 0.915
        },
        {
         "k": 53.5,
@@ -17910,33 +17950,33 @@
        },
        {
         "k": 54.25,
-        "bid": 0.81,
-        "ask": 0.9,
-        "p": 0.855
+        "bid": 0.82,
+        "ask": 0.91,
+        "p": 0.865
        },
        {
         "k": 54.5,
-        "bid": 0.79,
-        "ask": 0.88,
-        "p": 0.835
+        "bid": 0.8,
+        "ask": 0.89,
+        "p": 0.845
        },
        {
         "k": 54.75,
-        "bid": 0.77,
-        "ask": 0.86,
-        "p": 0.815
+        "bid": 0.78,
+        "ask": 0.87,
+        "p": 0.825
        },
        {
         "k": 55,
-        "bid": 0.75,
-        "ask": 0.84,
-        "p": 0.795
+        "bid": 0.76,
+        "ask": 0.85,
+        "p": 0.805
        },
        {
         "k": 55.25,
-        "bid": 0.73,
-        "ask": 0.82,
-        "p": 0.775
+        "bid": 0.74,
+        "ask": 0.83,
+        "p": 0.785
        },
        {
         "k": 55.5,
@@ -17946,9 +17986,9 @@
        },
        {
         "k": 55.75,
-        "bid": 0.68,
-        "ask": 0.77,
-        "p": 0.725
+        "bid": 0.69,
+        "ask": 0.78,
+        "p": 0.735
        },
        {
         "k": 56,
@@ -17958,9 +17998,9 @@
        },
        {
         "k": 56.25,
-        "bid": 0.63,
-        "ask": 0.72,
-        "p": 0.675
+        "bid": 0.64,
+        "ask": 0.73,
+        "p": 0.685
        },
        {
         "k": 56.5,
@@ -18012,9 +18052,9 @@
        },
        {
         "k": 58.5,
-        "bid": 0.39,
-        "ask": 0.48,
-        "p": 0.435
+        "bid": 0.38,
+        "ask": 0.47,
+        "p": 0.425
        },
        {
         "k": 58.75,
@@ -18030,9 +18070,9 @@
        },
        {
         "k": 59.25,
-        "bid": 0.31,
-        "ask": 0.4,
-        "p": 0.355
+        "bid": 0.3,
+        "ask": 0.39,
+        "p": 0.345
        },
        {
         "k": 59.5,
@@ -18042,15 +18082,15 @@
        },
        {
         "k": 59.75,
-        "bid": 0.26,
-        "ask": 0.35,
-        "p": 0.305
+        "bid": 0.25,
+        "ask": 0.34,
+        "p": 0.295
        },
        {
         "k": 60,
-        "bid": 0.24,
-        "ask": 0.33,
-        "p": 0.285
+        "bid": 0.23,
+        "ask": 0.32,
+        "p": 0.275
        },
        {
         "k": 60.25,
@@ -18081,7 +18121,7 @@
       },
       "medianBid": 57.75,
       "medianAsk": 59,
-      "mean": 58.617,
+      "mean": 58.636,
       "volume": 6195,
       "openInterest": 4135,
       "quotedAt": "2026-11-30",
@@ -18094,21 +18134,21 @@
        },
        {
         "k": 48.75,
+        "bid": 0.92,
+        "ask": 0.99,
+        "p": 0.955
+       },
+       {
+        "k": 49,
         "bid": 0.91,
         "ask": 0.99,
         "p": 0.95
        },
        {
-        "k": 49,
-        "bid": 0.9,
-        "ask": 0.99,
-        "p": 0.945
-       },
-       {
         "k": 49.25,
-        "bid": 0.91,
+        "bid": 0.92,
         "ask": 0.99,
-        "p": 0.945
+        "p": 0.95
        },
        {
         "k": 49.5,
@@ -18136,15 +18176,15 @@
        },
        {
         "k": 50.5,
-        "bid": 0.87,
-        "ask": 0.96,
-        "p": 0.915
+        "bid": 0.88,
+        "ask": 0.97,
+        "p": 0.925
        },
        {
         "k": 50.75,
-        "bid": 0.86,
-        "ask": 0.95,
-        "p": 0.905
+        "bid": 0.87,
+        "ask": 0.96,
+        "p": 0.915
        },
        {
         "k": 51,
@@ -18178,15 +18218,15 @@
        },
        {
         "k": 52.25,
-        "bid": 0.81,
-        "ask": 0.9,
-        "p": 0.855
+        "bid": 0.82,
+        "ask": 0.91,
+        "p": 0.865
        },
        {
         "k": 52.5,
-        "bid": 0.8,
-        "ask": 0.89,
-        "p": 0.845
+        "bid": 0.81,
+        "ask": 0.9,
+        "p": 0.855
        },
        {
         "k": 52.75,
@@ -18202,9 +18242,9 @@
        },
        {
         "k": 53.25,
-        "bid": 0.76,
-        "ask": 0.85,
-        "p": 0.805
+        "bid": 0.77,
+        "ask": 0.86,
+        "p": 0.815
        },
        {
         "k": 53.5,
@@ -18220,9 +18260,9 @@
        },
        {
         "k": 54,
-        "bid": 0.72,
-        "ask": 0.81,
-        "p": 0.765
+        "bid": 0.73,
+        "ask": 0.82,
+        "p": 0.775
        },
        {
         "k": 54.25,
@@ -18251,26 +18291,26 @@
        {
         "k": 55.25,
         "bid": 0.72,
-        "ask": 0.74,
+        "ask": 0.75,
         "p": 0.715
        },
        {
         "k": 55.5,
         "bid": 0.75,
-        "ask": 0.8,
+        "ask": 0.79,
         "p": 0.715
        },
        {
         "k": 55.75,
         "bid": 0.75,
-        "ask": 0.8,
+        "ask": 0.81,
         "p": 0.715
        },
        {
         "k": 56,
-        "bid": 0.61,
-        "ask": 0.7,
-        "p": 0.655
+        "bid": 0.62,
+        "ask": 0.71,
+        "p": 0.665
        },
        {
         "k": 56.25,
@@ -18346,9 +18386,9 @@
        },
        {
         "k": 59.25,
-        "bid": 0.39,
-        "ask": 0.48,
-        "p": 0.435
+        "bid": 0.38,
+        "ask": 0.47,
+        "p": 0.425
        },
        {
         "k": 59.5,
@@ -18397,7 +18437,7 @@
       },
       "medianBid": 55.75,
       "medianAsk": 55.75,
-      "mean": 61.781,
+      "mean": 57.833,
       "volume": 200,
       "openInterest": 200,
       "quotedAt": "2026-11-30",
@@ -18416,15 +18456,15 @@
        },
        {
         "k": 49,
-        "bid": 0.79,
-        "ask": 0.88,
-        "p": 0.835
+        "bid": 0.8,
+        "ask": 0.89,
+        "p": 0.845
        },
        {
         "k": 49.25,
-        "bid": 0.78,
-        "ask": 0.87,
-        "p": 0.825
+        "bid": 0.79,
+        "ask": 0.88,
+        "p": 0.835
        },
        {
         "k": 49.5,
@@ -18446,75 +18486,75 @@
        },
        {
         "k": 50.25,
+        "bid": 0.76,
+        "ask": 0.85,
+        "p": 0.805
+       },
+       {
+        "k": 50.5,
         "bid": 0.75,
         "ask": 0.84,
         "p": 0.795
        },
        {
-        "k": 50.5,
+        "k": 50.75,
         "bid": 0.74,
         "ask": 0.83,
         "p": 0.785
        },
        {
-        "k": 50.75,
+        "k": 51,
         "bid": 0.73,
         "ask": 0.82,
         "p": 0.775
        },
        {
-        "k": 51,
+        "k": 51.25,
         "bid": 0.72,
         "ask": 0.81,
         "p": 0.765
        },
        {
-        "k": 51.25,
+        "k": 51.5,
         "bid": 0.71,
         "ask": 0.8,
         "p": 0.755
        },
        {
-        "k": 51.5,
+        "k": 51.75,
         "bid": 0.7,
         "ask": 0.79,
         "p": 0.745
        },
        {
-        "k": 51.75,
-        "bid": 0.69,
-        "ask": 0.78,
-        "p": 0.735
-       },
-       {
         "k": 52,
-        "bid": 0.69,
-        "ask": 0.78,
-        "p": 0.735
+        "bid": 0.7,
+        "ask": 0.79,
+        "p": 0.745
        },
        {
         "k": 52.25,
+        "bid": 0.69,
+        "ask": 0.78,
+        "p": 0.735
+       },
+       {
+        "k": 52.5,
         "bid": 0.68,
         "ask": 0.77,
         "p": 0.725
        },
        {
-        "k": 52.5,
+        "k": 52.75,
         "bid": 0.67,
         "ask": 0.76,
         "p": 0.715
        },
        {
-        "k": 52.75,
+        "k": 53,
         "bid": 0.66,
         "ask": 0.75,
         "p": 0.705
-       },
-       {
-        "k": 53,
-        "bid": 0.65,
-        "ask": 0.74,
-        "p": 0.695
        },
        {
         "k": 53.25,
@@ -18542,15 +18582,15 @@
        },
        {
         "k": 54.25,
-        "bid": 0.59,
-        "ask": 0.68,
-        "p": 0.635
+        "bid": 0.6,
+        "ask": 0.69,
+        "p": 0.645
        },
        {
         "k": 54.5,
-        "bid": 0.58,
-        "ask": 0.67,
-        "p": 0.625
+        "bid": 0.59,
+        "ask": 0.68,
+        "p": 0.635
        },
        {
         "k": 54.75,
@@ -18572,9 +18612,9 @@
        },
        {
         "k": 55.5,
-        "bid": 0.53,
-        "ask": 0.62,
-        "p": 0.575
+        "bid": 0.54,
+        "ask": 0.63,
+        "p": 0.585
        },
        {
         "k": 55.75,
@@ -18588,12 +18628,12 @@
       "event": "KXDDR5MS-27APR",
       "month": "2027-04",
       "median": {
-       "value": 48.699,
+       "value": 48.7,
        "censored": null
       },
       "medianBid": 48.584,
       "medianAsk": 55.75,
-      "mean": 55.724,
+      "mean": 55.735,
       "volume": 972,
       "openInterest": 468,
       "quotedAt": "2026-11-30",
@@ -18601,8 +18641,8 @@
        {
         "k": 48.5,
         "bid": 0.75,
-        "ask": 0.84,
-        "p": 0.795
+        "ask": 0.85,
+        "p": 0.8
        },
        {
         "k": 48.75,
@@ -18619,14 +18659,14 @@
        {
         "k": 49.25,
         "bid": 0.01,
-        "ask": 0.82,
-        "p": 0.415
+        "ask": 0.83,
+        "p": 0.42
        },
        {
         "k": 49.5,
         "bid": 0.01,
-        "ask": 0.81,
-        "p": 0.41
+        "ask": 0.82,
+        "p": 0.415
        },
        {
         "k": 49.75,
@@ -18649,20 +18689,20 @@
        {
         "k": 50.5,
         "bid": 0.01,
-        "ask": 0.78,
-        "p": 0.395
+        "ask": 0.79,
+        "p": 0.4
        },
        {
         "k": 50.75,
         "bid": 0.01,
-        "ask": 0.77,
-        "p": 0.39
+        "ask": 0.78,
+        "p": 0.395
        },
        {
         "k": 51,
         "bid": 0.1,
         "ask": 0.76,
-        "p": 0.39
+        "p": 0.395
        },
        {
         "k": 51.25,
@@ -18697,20 +18737,20 @@
        {
         "k": 52.5,
         "bid": 0.01,
-        "ask": 0.7,
-        "p": 0.355
+        "ask": 0.71,
+        "p": 0.36
        },
        {
         "k": 52.75,
         "bid": 0.01,
-        "ask": 0.69,
-        "p": 0.35
+        "ask": 0.7,
+        "p": 0.355
        },
        {
         "k": 53,
         "bid": 0.01,
-        "ask": 0.68,
-        "p": 0.345
+        "ask": 0.69,
+        "p": 0.35
        },
        {
         "k": 53.25,
@@ -20276,195 +20316,195 @@
       "event": "KXDDR5MS-27DEC",
       "month": "2027-12",
       "median": {
-       "value": 58,
+       "value": 57.625,
        "censored": null
       },
       "medianBid": 57.5,
-      "medianAsk": 59.25,
-      "mean": 64.856,
+      "medianAsk": 60.5,
+      "mean": 60.844,
       "volume": 0,
       "openInterest": 0,
       "quotedAt": "2026-12-01",
       "strikes": [
        {
         "k": 57.5,
-        "bid": 0.49,
-        "ask": 0.53,
-        "p": 0.51
+        "bid": 0.46,
+        "ask": 0.55,
+        "p": 0.505
        },
        {
         "k": 57.75,
-        "bid": 0.49,
+        "bid": 0.45,
         "ask": 0.54,
-        "p": 0.51
+        "p": 0.495
        },
        {
         "k": 58,
-        "bid": 0.48,
-        "ask": 0.52,
-        "p": 0.5
+        "bid": 0.45,
+        "ask": 0.54,
+        "p": 0.495
        },
        {
         "k": 58.25,
-        "bid": 0.48,
-        "ask": 0.52,
-        "p": 0.5
+        "bid": 0.45,
+        "ask": 0.54,
+        "p": 0.495
        },
        {
         "k": 58.5,
-        "bid": 0.48,
+        "bid": 0.44,
         "ask": 0.53,
-        "p": 0.5
+        "p": 0.485
        },
        {
         "k": 58.75,
-        "bid": 0.47,
-        "ask": 0.51,
-        "p": 0.49
+        "bid": 0.44,
+        "ask": 0.53,
+        "p": 0.485
        },
        {
         "k": 59,
-        "bid": 0.47,
+        "bid": 0.43,
         "ask": 0.52,
-        "p": 0.49
+        "p": 0.475
        },
        {
         "k": 59.25,
-        "bid": 0.46,
-        "ask": 0.5,
-        "p": 0.48
+        "bid": 0.43,
+        "ask": 0.52,
+        "p": 0.475
        },
        {
         "k": 59.5,
-        "bid": 0.46,
-        "ask": 0.5,
-        "p": 0.48
+        "bid": 0.43,
+        "ask": 0.52,
+        "p": 0.475
        },
        {
         "k": 59.75,
-        "bid": 0.46,
+        "bid": 0.42,
         "ask": 0.51,
-        "p": 0.48
+        "p": 0.465
        },
        {
         "k": 60,
-        "bid": 0.45,
-        "ask": 0.49,
-        "p": 0.47
+        "bid": 0.42,
+        "ask": 0.51,
+        "p": 0.465
        },
        {
         "k": 60.25,
-        "bid": 0.45,
-        "ask": 0.49,
-        "p": 0.47
+        "bid": 0.42,
+        "ask": 0.51,
+        "p": 0.465
        },
        {
         "k": 60.5,
-        "bid": 0.44,
-        "ask": 0.48,
-        "p": 0.46
+        "bid": 0.41,
+        "ask": 0.5,
+        "p": 0.455
        },
        {
         "k": 60.75,
-        "bid": 0.44,
-        "ask": 0.48,
-        "p": 0.46
+        "bid": 0.41,
+        "ask": 0.5,
+        "p": 0.455
        },
        {
         "k": 61,
-        "bid": 0.44,
+        "bid": 0.4,
         "ask": 0.49,
-        "p": 0.46
+        "p": 0.445
        },
        {
         "k": 61.25,
-        "bid": 0.43,
-        "ask": 0.47,
-        "p": 0.45
+        "bid": 0.4,
+        "ask": 0.49,
+        "p": 0.445
        },
        {
         "k": 61.5,
-        "bid": 0.43,
-        "ask": 0.47,
-        "p": 0.45
+        "bid": 0.4,
+        "ask": 0.49,
+        "p": 0.445
        },
        {
         "k": 61.75,
-        "bid": 0.43,
+        "bid": 0.39,
         "ask": 0.48,
-        "p": 0.45
+        "p": 0.435
        },
        {
         "k": 62,
-        "bid": 0.42,
-        "ask": 0.46,
-        "p": 0.44
+        "bid": 0.39,
+        "ask": 0.48,
+        "p": 0.435
        },
        {
         "k": 62.25,
-        "bid": 0.42,
-        "ask": 0.46,
-        "p": 0.44
+        "bid": 0.39,
+        "ask": 0.48,
+        "p": 0.435
        },
        {
         "k": 62.5,
-        "bid": 0.42,
+        "bid": 0.38,
         "ask": 0.47,
-        "p": 0.44
+        "p": 0.425
        },
        {
         "k": 62.75,
-        "bid": 0.41,
-        "ask": 0.45,
-        "p": 0.43
+        "bid": 0.38,
+        "ask": 0.47,
+        "p": 0.425
        },
        {
         "k": 63,
-        "bid": 0.41,
+        "bid": 0.37,
         "ask": 0.46,
-        "p": 0.43
+        "p": 0.415
        },
        {
         "k": 63.25,
-        "bid": 0.4,
-        "ask": 0.44,
-        "p": 0.42
+        "bid": 0.37,
+        "ask": 0.46,
+        "p": 0.415
        },
        {
         "k": 63.5,
-        "bid": 0.4,
-        "ask": 0.44,
-        "p": 0.42
+        "bid": 0.37,
+        "ask": 0.46,
+        "p": 0.415
        },
        {
         "k": 63.75,
-        "bid": 0.4,
+        "bid": 0.36,
         "ask": 0.45,
-        "p": 0.42
+        "p": 0.405
        },
        {
         "k": 64,
-        "bid": 0.39,
-        "ask": 0.43,
-        "p": 0.41
+        "bid": 0.36,
+        "ask": 0.45,
+        "p": 0.405
        },
        {
         "k": 64.25,
-        "bid": 0.39,
-        "ask": 0.43,
-        "p": 0.41
+        "bid": 0.36,
+        "ask": 0.45,
+        "p": 0.405
        },
        {
         "k": 64.5,
-        "bid": 0.4,
-        "ask": 0.42,
-        "p": 0.41
+        "bid": 0.35,
+        "ask": 0.44,
+        "p": 0.395
        },
        {
         "k": 64.75,
-        "bid": 0.38,
-        "ask": 0.42,
-        "p": 0.4
+        "bid": 0.35,
+        "ask": 0.44,
+        "p": 0.395
        }
       ]
      }
@@ -20473,12 +20513,12 @@
   ]
  },
  "power": {
-  "asOf": "2026-12-05",
-  "realTimeLatest": 22.01,
-  "realTimeAvg": 29.33,
-  "realTimeMin": 21.4,
-  "realTimeMax": 36.75,
-  "dayAheadAvg": 23.89
+  "asOf": "2026-12-06",
+  "realTimeLatest": -3.32,
+  "realTimeAvg": 8.64,
+  "realTimeMin": -4.28,
+  "realTimeMax": 22.17,
+  "dayAheadAvg": 13.85
  },
  "twse": {
   "month": "2026-10",
