@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-12T06:35:43.054Z",
+ "generatedAt": "2026-12-13T05:15:25.025Z",
  "feeds": [
   {
    "id": "tokens",
    "label": "OpenRouter provider quotes",
    "url": "https://openrouter.ai/api/v1/models",
    "state": "live",
-   "asOf": "2026-12-12",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
-   "note": "8 models, 177 endpoints"
+   "asOf": "2026-12-13",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
+   "note": "8 models, 176 endpoints"
   },
   {
    "id": "gpu",
    "label": "Vast.ai marketplace asks",
    "url": "https://console.vast.ai/api/v0/bundles/",
    "state": "live",
-   "asOf": "2026-12-12",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
-   "note": "H100 $2.83 (30), H200 $4.07 (80), B200 $8.13 (22), B300 $10.00 (23), A100 $0.74 (129), L40S $0.70 (36), RTX 5090 $0.57 (64)"
+   "asOf": "2026-12-13",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
+   "note": "H100 $3.38 (25), H200 $4.13 (68), B200 $8.13 (31), B300 $10.01 (28), A100 $0.73 (111), L40S $0.73 (43), RTX 5090 $0.55 (64)"
   },
   {
    "id": "ladders",
@@ -25,7 +25,7 @@
    "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXH100MS",
    "state": "stale",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
    "note": "no ladders returned"
   },
   {
@@ -34,7 +34,7 @@
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/260.json",
    "state": "live",
    "asOf": "2026-12-10",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
    "note": "4.15%"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://fred.stlouisfed.org/",
    "state": "live",
    "asOf": "2026-12-10",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
    "note": "11 series"
   },
   {
@@ -52,8 +52,8 @@
    "url": "https://www.ercot.com/api/1/services/read/dashboards/systemWidePrices.json",
    "state": "live",
    "asOf": "2026-12-12",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
-   "note": "real-time $14.66/MWh, day-ahead avg $18.36"
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
+   "note": "real-time $17.28/MWh, day-ahead avg $18.36"
   },
   {
    "id": "twse",
@@ -61,7 +61,7 @@
    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
    "state": "live",
    "asOf": "2026-11",
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
    "note": "Hon Hai (Foxconn) +49.3347405890423%, TSMC +63.52851303685409%, Wistron +99.86373461092312%, Quanta +91.88900095373953%"
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.alphavantage.co/",
    "state": "needs-key",
    "asOf": null,
-   "fetchedAt": "2026-12-12T06:35:43.054Z",
+   "fetchedAt": "2026-12-13T05:15:25.025Z",
    "note": "set the ALPHAVANTAGE_API_KEY repository secret to enable"
   }
  ],
@@ -1248,6 +1248,10 @@
     [
      "2026-12-12",
      8.127
+    ],
+    [
+     "2026-12-13",
+     8.128
     ]
    ],
    "own": true
@@ -1377,6 +1381,10 @@
     [
      "2026-12-12",
      2.825
+    ],
+    [
+     "2026-12-13",
+     3.376
     ]
    ],
    "own": true
@@ -1506,6 +1514,10 @@
     [
      "2026-12-12",
      4.068
+    ],
+    [
+     "2026-12-13",
+     4.132
     ]
    ],
    "own": true
@@ -1634,6 +1646,10 @@
     ],
     [
      "2026-12-12",
+     0.1
+    ],
+    [
+     "2026-12-13",
      0.1
     ]
    ],
@@ -1764,6 +1780,10 @@
     [
      "2026-12-12",
      0.6
+    ],
+    [
+     "2026-12-13",
+     0.6
     ]
    ],
    "own": true
@@ -1892,6 +1912,10 @@
     ],
     [
      "2026-12-12",
+     42
+    ],
+    [
+     "2026-12-13",
      42
     ]
    ],
@@ -2145,10 +2169,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "points": [
-    [
-     "2025-11-07",
-     4.11
-    ],
     [
      "2025-11-10",
      4.13
@@ -3241,10 +3261,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
    "points": [
-    [
-     "2025-11-07",
-     1.06
-    ],
     [
      "2025-11-10",
      1.05
@@ -4398,10 +4414,6 @@
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "points": [
     [
-     "2025-11-07",
-     3.15
-    ],
-    [
      "2025-11-10",
      3.02
     ],
@@ -5553,10 +5565,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
    "points": [
-    [
-     "2025-11-07",
-     8.98
-    ],
     [
      "2025-11-10",
      8.88
@@ -6710,10 +6718,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXTAUS",
    "points": [
     [
-     "2025-11-07",
-     30.98
-    ],
-    [
      "2025-11-10",
      30.96
     ],
@@ -7789,10 +7793,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DEXKOUS",
    "points": [
-    [
-     "2025-11-07",
-     1461.07
-    ],
     [
      "2025-11-10",
      1456.34
@@ -8870,10 +8870,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
    "points": [
     [
-     "2025-11-07",
-     153.06
-    ],
-    [
      "2025-11-10",
      153.99
     ],
@@ -9949,10 +9945,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "points": [
-    [
-     "2025-11-07",
-     3.76
-    ],
     [
      "2025-11-10",
      3.8
@@ -11256,6 +11248,10 @@
     [
      "2026-12-12",
      0.736
+    ],
+    [
+     "2026-12-13",
+     0.734
     ]
    ],
    "own": true
@@ -11381,6 +11377,10 @@
     [
      "2026-12-12",
      10.003
+    ],
+    [
+     "2026-12-13",
+     10.008
     ]
    ],
    "own": true
@@ -11506,6 +11506,10 @@
     [
      "2026-12-12",
      0.702
+    ],
+    [
+     "2026-12-13",
+     0.734
     ]
    ],
    "own": true
@@ -11631,6 +11635,10 @@
     [
      "2026-12-12",
      0.575
+    ],
+    [
+     "2026-12-13",
+     0.55
     ]
    ],
    "own": true
@@ -11805,7 +11813,7 @@
   }
  },
  "tokens": {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "models": [
    {
     "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -12003,6 +12011,18 @@
       "timeOfDay": true
      },
      {
+      "provider": "StepFun",
+      "tag": "stepfun/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0015,
+      "uptime": 96.66666666666667,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "StreamLake",
       "tag": "streamlake/fp8",
       "tier": null,
@@ -12067,9 +12087,9 @@
       "tag": "inference-net/us",
       "tier": null,
       "quant": "fp8",
-      "input": 0.08,
-      "output": 0.635,
-      "cached": 0.008,
+      "input": 0.088,
+      "output": 0.698,
+      "cached": 0.009,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12079,9 +12099,9 @@
       "tag": "inference-net/fp8",
       "tier": null,
       "quant": "fp8",
-      "input": 0.08,
-      "output": 0.635,
-      "cached": 0.008,
+      "input": 0.088,
+      "output": 0.698,
+      "cached": 0.009,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12127,18 +12147,6 @@
       "tag": "primalabs",
       "tier": null,
       "quant": "unknown",
-      "input": 0.105,
-      "output": 0.42,
-      "cached": 0.0021,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "StepFun",
-      "tag": "stepfun/fp8",
-      "tier": null,
-      "quant": "fp8",
       "input": 0.105,
       "output": 0.42,
       "cached": 0.0021,
@@ -12231,18 +12239,6 @@
       "timeOfDay": true
      },
      {
-      "provider": "Doubleword",
-      "tag": "doubleword/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.18,
-      "output": 0.72,
-      "cached": 0.0036,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "Venice",
       "tag": "venice/fp8",
       "tier": null,
@@ -12310,6 +12306,18 @@
       "input": 0.21,
       "output": 0.62,
       "cached": 0.0105,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Doubleword",
+      "tag": "doubleword/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.21,
+      "output": 0.84,
+      "cached": 0.0042,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12406,7 +12414,7 @@
       "input": 0.3,
       "output": 1.2,
       "cached": 0.006,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12574,7 +12582,7 @@
       "input": 1.2,
       "output": 4.8,
       "cached": 0.024,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      }
@@ -12590,7 +12598,7 @@
      "output": 10,
      "cached": 0.2,
      "from": "builder",
-     "copies": 9
+     "copies": 10
     },
     "providers": 26,
     "timeOfDay": false,
@@ -12615,8 +12623,8 @@
       "input": 0.253,
       "output": 8.1,
       "cached": 0.18,
-      "uptime": 100,
-      "status": 0,
+      "uptime": 76.66666666666667,
+      "status": -2,
       "timeOfDay": false
      },
      {
@@ -12663,8 +12671,8 @@
       "input": 1.25,
       "output": 6.25,
       "cached": 0.125,
-      "uptime": 0,
-      "status": -5,
+      "uptime": 100,
+      "status": 0,
       "timeOfDay": false
      },
      {
@@ -12692,25 +12700,13 @@
       "timeOfDay": false
      },
      {
-      "provider": "Particle AI",
-      "tag": "particle-ai/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 1.45,
-      "output": 7.25,
-      "cached": 0.145,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "Morph",
       "tag": "morph/fp8",
       "tier": null,
       "quant": "fp8",
-      "input": 1.707,
-      "output": 11.174,
-      "cached": 0.214,
+      "input": 1.568,
+      "output": 10.263,
+      "cached": 0.196,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12735,7 +12731,7 @@
       "input": 1.8,
       "output": 9,
       "cached": 0.18,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12788,13 +12784,13 @@
       "timeOfDay": false
      },
      {
-      "provider": "PrimaLabs",
-      "tag": "primalabs/mxfp4",
+      "provider": "Particle AI",
+      "tag": "particle-ai/mxfp4",
       "tier": null,
       "quant": "mxfp4",
-      "input": 1.9,
-      "output": 9.5,
-      "cached": 0.19,
+      "input": 1.826,
+      "output": 9.134,
+      "cached": 0.184,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12879,7 +12875,7 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12888,6 +12884,18 @@
       "tag": "fireworks",
       "tier": null,
       "quant": "unknown",
+      "input": 2,
+      "output": 10,
+      "cached": 0.2,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimaLabs",
+      "tag": "primalabs/mxfp4",
+      "tier": null,
+      "quant": "mxfp4",
       "input": 2,
       "output": 10,
       "cached": 0.2,
@@ -12915,7 +12923,7 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12939,8 +12947,8 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": 90,
-      "status": -2,
+      "uptime": 100,
+      "status": 0,
       "timeOfDay": false
      },
      {
@@ -12975,7 +12983,7 @@
       "input": 2.5,
       "output": 12.5,
       "cached": 0.25,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -12984,8 +12992,8 @@
       "tag": "inference-net/us/fast",
       "tier": "priority",
       "quant": "mxfp4",
-      "input": 2.7,
-      "output": 13.5,
+      "input": 2.97,
+      "output": 14.85,
       "cached": 0.27,
       "uptime": 100,
       "status": 0,
@@ -12996,8 +13004,8 @@
       "tag": "inference-net/fast",
       "tier": "priority",
       "quant": "mxfp4",
-      "input": 2.7,
-      "output": 13.5,
+      "input": 2.97,
+      "output": 14.85,
       "cached": 0.27,
       "uptime": 100,
       "status": 0,
@@ -13008,9 +13016,9 @@
       "tag": "particle-ai/mxfp4/fast",
       "tier": "priority",
       "quant": "mxfp4",
-      "input": 3.05,
-      "output": 13.5,
-      "cached": 0.205,
+      "input": 3.843,
+      "output": 17.006,
+      "cached": 0.258,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13035,7 +13043,7 @@
       "input": 4,
       "output": 20,
       "cached": 0.2,
-      "uptime": 93.10344827586206,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13047,7 +13055,7 @@
       "input": 4.4,
       "output": 22,
       "cached": 0.22,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13085,21 +13093,9 @@
       "tag": "chutes/mxfp4",
       "tier": null,
       "quant": "mxfp4",
-      "input": 0.765,
-      "output": 2.385,
-      "cached": 0.025627,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Doubleword",
-      "tag": "doubleword/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 0.8,
-      "output": 2.4,
-      "cached": 0.03,
+      "input": 0.6375,
+      "output": 1.9875,
+      "cached": 0.021356,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13123,31 +13119,19 @@
       "quant": "fp4",
       "input": 0.85,
       "output": 2.55,
-      "cached": 0.034,
+      "cached": 0.02975,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
      {
-      "provider": "InferenceNet",
-      "tag": "inference-net/mxfp4/us",
+      "provider": "Doubleword",
+      "tag": "doubleword/mxfp4",
       "tier": null,
       "quant": "mxfp4",
-      "input": 0.9,
-      "output": 2.7,
-      "cached": 0.027,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 0.9,
-      "output": 2.7,
-      "cached": 0.027,
+      "input": 0.92,
+      "output": 2.76,
+      "cached": 0.02852,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13160,6 +13144,30 @@
       "input": 0.95,
       "output": 2.85,
       "cached": 0.0475,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "InferenceNet",
+      "tag": "inference-net/mxfp4/us",
+      "tier": null,
+      "quant": "mxfp4",
+      "input": 0.99,
+      "output": 2.97,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "InferenceNet",
+      "tag": "inference-net/mxfp4",
+      "tier": null,
+      "quant": "mxfp4",
+      "input": 0.99,
+      "output": 2.97,
+      "cached": 0.03,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13290,6 +13298,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Chutes",
+      "tag": "chutes/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.029,
+      "output": 0.175,
+      "cached": 0.00145,
+      "uptime": 100,
+      "status": -2,
+      "timeOfDay": false
+     },
+     {
       "provider": "PrimeIntellect",
       "tag": "primeintellect/flex",
       "tier": "flex",
@@ -13297,18 +13317,6 @@
       "input": 0.03,
       "output": 0.18,
       "cached": 0.0015,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Chutes",
-      "tag": "chutes/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.039,
-      "output": 0.29,
-      "cached": 0.002925,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13339,9 +13347,9 @@
      },
      {
       "provider": "DeepInfra",
-      "tag": "deepinfra/bf16",
+      "tag": "deepinfra/fp4",
       "tier": null,
-      "quant": "bf16",
+      "quant": "fp4",
       "input": 0.06,
       "output": 0.36,
       "cached": 0.003,
@@ -13457,9 +13465,9 @@
      "output": 4.4,
      "cached": 0.26,
      "from": "builder",
-     "copies": 11
+     "copies": 10
     },
-    "providers": 12,
+    "providers": 11,
     "timeOfDay": false,
     "endpoints": [
      {
@@ -13470,18 +13478,6 @@
       "input": 1.2,
       "output": 4,
       "cached": 0.22,
-      "uptime": 72.72727272727273,
-      "status": -2,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Baidu",
-      "tag": "baidu",
-      "tier": null,
-      "quant": "unknown",
-      "input": 1.4,
-      "output": 4.4,
-      "cached": 0.26,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13530,7 +13526,7 @@
       "input": 1.4,
       "output": 4.4,
       "cached": 0.14,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13640,8 +13636,8 @@
       "tag": "doubleword/nvfp4",
       "tier": null,
       "quant": "nvfp4",
-      "input": 0.05,
-      "output": 0.12,
+      "input": 0.1,
+      "output": 0.28,
       "cached": 0.04,
       "uptime": 100,
       "status": 0,
@@ -13751,7 +13747,7 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.015,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13978,7 +13974,7 @@
       "output": 0.95,
       "cached": 0.0285,
       "uptime": 100,
-      "status": 0,
+      "status": -2,
       "timeOfDay": false
      },
      {
@@ -14013,7 +14009,7 @@
       "input": 0.3,
       "output": 1,
       "cached": 0.03,
-      "uptime": 75,
+      "uptime": 100,
       "status": -2,
       "timeOfDay": false
      },
@@ -14049,7 +14045,7 @@
       "input": 0.3,
       "output": 1,
       "cached": 0.06,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -14070,84 +14066,84 @@
   ]
  },
  "gpu": {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "skus": [
    {
     "sku": "H100",
-    "offers": 30,
-    "gpus": 58,
-    "verifiedShare": 0.733,
+    "offers": 25,
+    "gpus": 48,
+    "verifiedShare": 0.8,
     "min": 1.734,
-    "p25": 2.162,
-    "median": 2.825,
-    "p75": 3.334,
-    "max": 4.074
+    "p25": 2.534,
+    "median": 3.376,
+    "p75": 3.47,
+    "max": 4.314
    },
    {
     "sku": "H200",
-    "offers": 80,
-    "gpus": 226,
-    "verifiedShare": 0.863,
-    "min": 2.896,
+    "offers": 68,
+    "gpus": 175,
+    "verifiedShare": 0.897,
+    "min": 2.621,
     "p25": 3.895,
-    "median": 4.068,
-    "p75": 4.668,
-    "max": 6.474
+    "median": 4.132,
+    "p75": 4.669,
+    "max": 6.941
    },
    {
     "sku": "B200",
-    "offers": 22,
-    "gpus": 67,
-    "verifiedShare": 0.909,
-    "min": 6.646,
-    "p25": 6.993,
-    "median": 8.127,
-    "p75": 9.22,
+    "offers": 31,
+    "gpus": 123,
+    "verifiedShare": 0.871,
+    "min": 6.989,
+    "p25": 7.547,
+    "median": 8.128,
+    "p75": 9.375,
     "max": 10.001
    },
    {
     "sku": "B300",
-    "offers": 23,
-    "gpus": 109,
-    "verifiedShare": 0.261,
-    "min": 8.125,
-    "p25": 9.876,
-    "median": 10.003,
-    "p75": 10.62,
+    "offers": 28,
+    "gpus": 124,
+    "verifiedShare": 0.714,
+    "min": 9.063,
+    "p25": 10.001,
+    "median": 10.008,
+    "p75": 10.852,
     "max": 12.501
    },
    {
     "sku": "A100",
-    "offers": 129,
-    "gpus": 271,
-    "verifiedShare": 0.907,
+    "offers": 111,
+    "gpus": 218,
+    "verifiedShare": 0.847,
     "min": 0.334,
-    "p25": 0.641,
-    "median": 0.736,
-    "p75": 1.07,
-    "max": 1.601
+    "p25": 0.601,
+    "median": 0.734,
+    "p75": 1.078,
+    "max": 1.662
    },
    {
     "sku": "L40S",
-    "offers": 36,
-    "gpus": 115,
-    "verifiedShare": 0.639,
+    "offers": 43,
+    "gpus": 128,
+    "verifiedShare": 0.674,
     "min": 0.467,
-    "p25": 0.594,
-    "median": 0.702,
-    "p75": 0.734,
+    "p25": 0.601,
+    "median": 0.734,
+    "p75": 0.756,
     "max": 0.87
    },
    {
     "sku": "RTX 5090",
     "offers": 64,
     "gpus": 86,
-    "verifiedShare": 0.563,
+    "verifiedShare": 0.547,
     "min": 0.191,
-    "p25": 0.488,
-    "median": 0.575,
-    "p75": 0.656,
-    "max": 0.804
+    "p25": 0.495,
+    "median": 0.55,
+    "p75": 0.63,
+    "max": 0.83
    }
   ]
  },
@@ -21146,10 +21142,10 @@
  },
  "power": {
   "asOf": "2026-12-12",
-  "realTimeLatest": 14.66,
-  "realTimeAvg": 15.32,
-  "realTimeMin": 14.66,
-  "realTimeMax": 15.97,
+  "realTimeLatest": 17.28,
+  "realTimeAvg": 18.7,
+  "realTimeMin": 13.09,
+  "realTimeMax": 29.98,
   "dayAheadAvg": 18.36
  },
  "twse": {
