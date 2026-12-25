@@ -332,3 +332,11 @@ date,model,providers,list_input,list_output,list_cached,min_input,min_output
 2026-12-24,qwen/qwen4-35b-a3b,16,0.06,0.36,0.003,0.02,0.144
 2026-12-24,thinkingmachines/inkling-2-small,10,0.3,1,0.03,0.15,0.5
 2026-12-24,z-ai/glm-5.4,18,1.4,4.4,0.26,1.19,3.74
+2026-12-25,amazon/ergo-1.0,9,1,3,0.03,0.85,2.1
+2026-12-25,deepseek/deepseek-v4.1-flash-1017,38,0.3,1.2,0.006,0.04,0.23
+2026-12-25,deepseek/deepseek-v4.1-flash-1214,48,0.15,0.6,0.003,0.02,0.1
+2026-12-25,minimax/minimax-m3.1-flash,11,0.075,0.3,0.0075,0.075,0.3
+2026-12-25,moonshotai/kimi-k3.1-pro,28,2,10,0.2,0.3,4.925
+2026-12-25,qwen/qwen4-35b-a3b,17,0.06,0.36,0.003,0.02,0.144
+2026-12-25,thinkingmachines/inkling-2-small,9,0.3,1,0.03,0.15,0.5
+2026-12-25,z-ai/glm-5.4,19,1.4,4.4,0.26,0.24,2

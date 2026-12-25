@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-24T19:33:46.225Z",
+ "generatedAt": "2026-12-25T19:20:57.288Z",
  "feeds": [
   {
    "id": "tokens",
    "label": "OpenRouter provider quotes",
    "url": "https://openrouter.ai/api/v1/models",
    "state": "live",
-   "asOf": "2026-12-24",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
-   "note": "8 models, 248 endpoints"
+   "asOf": "2026-12-25",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
+   "note": "8 models, 247 endpoints"
   },
   {
    "id": "gpu",
    "label": "Vast.ai marketplace asks",
    "url": "https://console.vast.ai/api/v0/bundles/",
    "state": "live",
-   "asOf": "2026-12-24",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
-   "note": "H100 $2.67 (25), H200 $3.81 (73), B200 $7.50 (27), B300 $8.76 (43), A100 $0.73 (129), L40S $0.67 (30), RTX 5090 $0.55 (64)"
+   "asOf": "2026-12-25",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
+   "note": "H100 $2.53 (23), H200 $3.87 (79), B200 $7.61 (37), B300 $8.76 (46), A100 $0.79 (129), L40S $0.64 (24), RTX 5090 $0.60 (64)"
   },
   {
    "id": "ladders",
@@ -25,7 +25,7 @@
    "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXH100MS",
    "state": "stale",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
    "note": "no ladders returned"
   },
   {
@@ -34,7 +34,7 @@
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/260.json",
    "state": "live",
    "asOf": "2026-12-23",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
    "note": "4.19%"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://fred.stlouisfed.org/",
    "state": "live",
    "asOf": "2026-12-23",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
    "note": "11 series"
   },
   {
@@ -51,9 +51,9 @@
    "label": "ERCOT hub prices",
    "url": "https://www.ercot.com/api/1/services/read/dashboards/systemWidePrices.json",
    "state": "live",
-   "asOf": "2026-12-24",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
-   "note": "real-time $10.88/MWh, day-ahead avg $27.88"
+   "asOf": "2026-12-25",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
+   "note": "real-time $-5.17/MWh, day-ahead avg $9.37"
   },
   {
    "id": "twse",
@@ -61,7 +61,7 @@
    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
    "state": "live",
    "asOf": "2026-11",
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
    "note": "Hon Hai (Foxconn) +49.3347405890423%, TSMC +63.52851303685409%, Wistron +99.86373461092312%, Quanta +91.88900095373953%"
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.alphavantage.co/",
    "state": "needs-key",
    "asOf": null,
-   "fetchedAt": "2026-12-24T19:33:46.225Z",
+   "fetchedAt": "2026-12-25T19:20:57.288Z",
    "note": "set the ALPHAVANTAGE_API_KEY repository secret to enable"
   }
  ],
@@ -1296,6 +1296,10 @@
     [
      "2026-12-24",
      7.503
+    ],
+    [
+     "2026-12-25",
+     7.611
     ]
    ],
    "own": true
@@ -1473,6 +1477,10 @@
     [
      "2026-12-24",
      2.668
+    ],
+    [
+     "2026-12-25",
+     2.534
     ]
    ],
    "own": true
@@ -1650,6 +1658,10 @@
     [
      "2026-12-24",
      3.815
+    ],
+    [
+     "2026-12-25",
+     3.869
     ]
    ],
    "own": true
@@ -1698,6 +1710,10 @@
     ],
     [
      "2026-12-24",
+     0.1
+    ],
+    [
+     "2026-12-25",
      0.1
     ]
    ],
@@ -1748,6 +1764,10 @@
     [
      "2026-12-24",
      0.6
+    ],
+    [
+     "2026-12-25",
+     0.6
     ]
    ],
    "own": true
@@ -1797,6 +1817,10 @@
     [
      "2026-12-24",
      47
+    ],
+    [
+     "2026-12-25",
+     48
     ]
    ],
    "own": true
@@ -1974,6 +1998,10 @@
     [
      "2026-12-24",
      27.88
+    ],
+    [
+     "2026-12-25",
+     9.37
     ]
    ],
    "own": true
@@ -2093,10 +2121,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "points": [
-    [
-     "2025-11-19",
-     4.13
-    ],
     [
      "2025-11-20",
      4.1
@@ -3193,10 +3217,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
    "points": [
-    [
-     "2025-11-19",
-     1.07
-    ],
     [
      "2025-11-20",
      1.08
@@ -4354,10 +4374,6 @@
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "points": [
     [
-     "2025-11-19",
-     3.17
-    ],
-    [
      "2025-11-20",
      3.17
     ],
@@ -5513,10 +5529,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
    "points": [
-    [
-     "2025-11-19",
-     9.19
-    ],
     [
      "2025-11-20",
      9.2
@@ -6674,10 +6686,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXTAUS",
    "points": [
     [
-     "2025-11-19",
-     31.22
-    ],
-    [
      "2025-11-20",
      31.23
     ],
@@ -7765,10 +7773,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DEXKOUS",
    "points": [
-    [
-     "2025-11-19",
-     1467.69
-    ],
     [
      "2025-11-20",
      1472.65
@@ -8858,10 +8862,6 @@
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
    "points": [
     [
-     "2025-11-19",
-     156.63
-    ],
-    [
      "2025-11-20",
      157.41
     ],
@@ -9949,10 +9949,6 @@
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "points": [
-    [
-     "2025-11-19",
-     3.94
-    ],
     [
      "2025-11-20",
      3.97
@@ -11316,6 +11312,10 @@
     [
      "2026-12-24",
      0.735
+    ],
+    [
+     "2026-12-25",
+     0.792
     ]
    ],
    "own": true
@@ -11489,6 +11489,10 @@
     [
      "2026-12-24",
      8.76
+    ],
+    [
+     "2026-12-25",
+     8.758
     ]
    ],
    "own": true
@@ -11662,6 +11666,10 @@
     [
      "2026-12-24",
      0.671
+    ],
+    [
+     "2026-12-25",
+     0.641
     ]
    ],
    "own": true
@@ -11835,6 +11843,10 @@
     [
      "2026-12-24",
      0.553
+    ],
+    [
+     "2026-12-25",
+     0.602
     ]
    ],
    "own": true
@@ -12009,7 +12021,7 @@
   }
  },
  "tokens": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "models": [
    {
     "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -12023,7 +12035,7 @@
      "from": "builder",
      "copies": 7
     },
-    "providers": 47,
+    "providers": 48,
     "timeOfDay": true,
     "endpoints": [
      {
@@ -12042,34 +12054,10 @@
       "provider": "Relace",
       "tag": "relace/prime",
       "tier": "priority",
-      "quant": "unknown",
-      "input": 0.02,
-      "output": 0.1,
-      "cached": 0.014,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Ornn",
-      "tag": "ornn/fp8",
-      "tier": null,
       "quant": "fp8",
-      "input": 0.025,
-      "output": 0.12,
-      "cached": 0.011,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Inferact vLLM",
-      "tag": "inferact-vllm/openrouter",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.034,
-      "output": 0.46,
-      "cached": 0.012,
+      "input": 0.02,
+      "output": 0.13,
+      "cached": 0.013,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12139,21 +12127,9 @@
       "tag": "morph/fp8",
       "tier": null,
       "quant": "fp8",
-      "input": 0.05,
-      "output": 0.3,
+      "input": 0.053,
+      "output": 0.318,
       "cached": 0.002,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Hyperbolic",
-      "tag": "hyperbolic/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.0525,
-      "output": 0.21,
-      "cached": 0.00105,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12166,6 +12142,18 @@
       "input": 0.0575,
       "output": 0.45,
       "cached": 0.00492,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Hyperbolic",
+      "tag": "hyperbolic/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.05775,
+      "output": 0.231,
+      "cached": 0.001155,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12303,6 +12291,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Krea",
+      "tag": "krea/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.075,
+      "output": 0.4,
+      "cached": 0.0015,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Fireworks",
       "tag": "fireworks/flex",
       "tier": "flex",
@@ -12346,18 +12346,6 @@
       "input": 0.09,
       "output": 0.24,
       "cached": 0.0006,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Alchemy",
-      "tag": "alchemy/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.09,
-      "output": 0.36,
-      "cached": 0.0018,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12448,9 +12436,9 @@
      },
      {
       "provider": "Relace",
-      "tag": "relace",
+      "tag": "relace/fp8",
       "tier": null,
-      "quant": "unknown",
+      "quant": "fp8",
       "input": 0.1,
       "output": 0.4,
       "cached": 0.002,
@@ -12478,6 +12466,30 @@
       "input": 0.1,
       "output": 0.6,
       "cached": 0.004,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Baidu",
+      "tag": "baidu",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.105,
+      "output": 0.42,
+      "cached": 0.0021,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Alchemy",
+      "tag": "alchemy/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.105,
+      "output": 0.42,
+      "cached": 0.0021,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12675,6 +12687,30 @@
       "timeOfDay": false
      },
      {
+      "provider": "BaseTen",
+      "tag": "baseten/us",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.1925,
+      "output": 0.77,
+      "cached": 0.0039,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "BaseTen",
+      "tag": "baseten",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.1925,
+      "output": 0.77,
+      "cached": 0.0039,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Crusoe",
       "tag": "crusoe/fp8",
       "tier": null,
@@ -12687,6 +12723,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Friendli",
+      "tag": "friendli",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.225,
+      "output": 0.9,
+      "cached": 0.0045,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Together",
       "tag": "together",
       "tier": null,
@@ -12694,42 +12742,6 @@
       "input": 0.24,
       "output": 0.96,
       "cached": 0.0048,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Friendli",
-      "tag": "friendli",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.25,
-      "output": 1,
-      "cached": 0.005,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "BaseTen",
-      "tag": "baseten/us",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.25,
-      "output": 1,
-      "cached": 0.005,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "BaseTen",
-      "tag": "baseten",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.25,
-      "output": 1,
-      "cached": 0.005,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12771,42 +12783,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "BaseTen",
-      "tag": "baseten/fast",
-      "tier": "priority",
-      "quant": "unknown",
-      "input": 0.5,
-      "output": 2,
-      "cached": 0.01,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/us/fast",
-      "tier": "priority",
-      "quant": "fp8",
-      "input": 0.544,
-      "output": 2.205,
-      "cached": 0.049,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/fast",
-      "tier": "priority",
-      "quant": "fp8",
-      "input": 0.544,
-      "output": 2.205,
-      "cached": 0.049,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "Chutes",
       "tag": "chutes/fp8",
       "tier": null,
@@ -12819,6 +12795,30 @@
       "timeOfDay": false
      },
      {
+      "provider": "InferenceNet",
+      "tag": "inference-net/us/fast",
+      "tier": "priority",
+      "quant": "fp8",
+      "input": 0.566,
+      "output": 2.315,
+      "cached": 0.051,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "InferenceNet",
+      "tag": "inference-net/fast",
+      "tier": "priority",
+      "quant": "fp8",
+      "input": 0.566,
+      "output": 2.315,
+      "cached": 0.051,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Morph",
       "tag": "morph/fast",
       "tier": "priority",
@@ -12826,6 +12826,18 @@
       "input": 0.585,
       "output": 2.365,
       "cached": 0.045,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "BaseTen",
+      "tag": "baseten/fast",
+      "tier": "priority",
+      "quant": "unknown",
+      "input": 0.65,
+      "output": 2.6,
+      "cached": 0.013,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -12866,23 +12878,11 @@
      "output": 1.2,
      "cached": 0.006,
      "from": "mode",
-     "copies": 7
+     "copies": 6
     },
-    "providers": 40,
+    "providers": 38,
     "timeOfDay": true,
     "endpoints": [
-     {
-      "provider": "Relace",
-      "tag": "relace/prime",
-      "tier": "priority",
-      "quant": "unknown",
-      "input": 0.02,
-      "output": 0.5,
-      "cached": 0.015,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
      {
       "provider": "Wafer",
       "tag": "wafer/us",
@@ -13059,7 +13059,7 @@
       "input": 0.0784,
       "output": 0.2352,
       "cached": 0.0023,
-      "uptime": 96.66666666666667,
+      "uptime": 83.33333333333334,
       "status": -2,
       "timeOfDay": false
      },
@@ -13112,18 +13112,6 @@
       "timeOfDay": true
      },
      {
-      "provider": "Baidu",
-      "tag": "baidu/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 0.09772,
-      "output": 0.39437,
-      "cached": 0.002094,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "DeepInfra",
       "tag": "deepinfra/fp8",
       "tier": null,
@@ -13131,18 +13119,6 @@
       "input": 0.098,
       "output": 0.294,
       "cached": 0.0029,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Relace",
-      "tag": "relace",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.1,
-      "output": 0.4,
-      "cached": 0.002,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13208,6 +13184,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Relace",
+      "tag": "relace/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.135,
+      "output": 0.23,
+      "cached": 0.002,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "PrimeIntellect",
       "tag": "primeintellect",
       "tier": null,
@@ -13215,18 +13203,6 @@
       "input": 0.1358,
       "output": 0.7,
       "cached": 0.007,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Anyscale",
-      "tag": "anyscale",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.144,
-      "output": 0.576,
-      "cached": 0.00288,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13275,7 +13251,7 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.003,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13371,7 +13347,7 @@
       "input": 0.24,
       "output": 0.96,
       "cached": 0.0056,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13383,6 +13359,18 @@
       "input": 0.25,
       "output": 1,
       "cached": 0.005,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Baidu",
+      "tag": "baidu/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.28,
+      "output": 1.13,
+      "cached": 0.006,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13424,18 +13412,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "Nebius",
-      "tag": "nebius/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.3,
-      "output": 1.2,
-      "cached": 0.006,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "Near AI",
       "tag": "near-ai",
       "tier": null,
@@ -13443,7 +13419,7 @@
       "input": 0.3,
       "output": 1.2,
       "cached": 0.006,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13572,9 +13548,9 @@
       "tag": "baseten/fast",
       "tier": "priority",
       "quant": "unknown",
-      "input": 0.6,
-      "output": 2.4,
-      "cached": 0.014,
+      "input": 0.78,
+      "output": 3.12,
+      "cached": 0.0182,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13587,7 +13563,7 @@
       "input": 1.2,
       "output": 4.8,
       "cached": 0.024,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      }
@@ -13603,9 +13579,9 @@
      "output": 10,
      "cached": 0.2,
      "from": "builder",
-     "copies": 10
+     "copies": 9
     },
-    "providers": 29,
+    "providers": 28,
     "timeOfDay": false,
     "endpoints": [
      {
@@ -13621,18 +13597,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "Thinking Machines",
-      "tag": "thinkingmachines/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.3,
-      "output": 10,
-      "cached": 0.05,
-      "uptime": 70,
-      "status": -2,
-      "timeOfDay": false
-     },
-     {
       "provider": "Wafer",
       "tag": "wafer/us",
       "tier": null,
@@ -13640,6 +13604,30 @@
       "input": 0.54,
       "output": 8.1,
       "cached": 0.117,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Thinking Machines",
+      "tag": "thinkingmachines/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.65,
+      "output": 8,
+      "cached": 0.05,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Nex AGI",
+      "tag": "nex-agi/mxfp4",
+      "tier": null,
+      "quant": "mxfp4",
+      "input": 0.65,
+      "output": 8,
+      "cached": 0.2,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13661,8 +13649,8 @@
       "tag": "ornn",
       "tier": null,
       "quant": "unknown",
-      "input": 0.92,
-      "output": 4.89,
+      "input": 0.91,
+      "output": 4.925,
       "cached": 0.0793,
       "uptime": 100,
       "status": 0,
@@ -13676,19 +13664,7 @@
       "input": 1,
       "output": 5,
       "cached": 0.1,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Morph",
-      "tag": "morph/fp8",
-      "tier": null,
-      "quant": "fp8",
-      "input": 1.069,
-      "output": 6.671,
-      "cached": 0.127,
-      "uptime": 96.66666666666667,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13724,30 +13700,6 @@
       "input": 1.25,
       "output": 6.25,
       "cached": 0.125,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Io Net",
-      "tag": "io-net/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 1.35,
-      "output": 7,
-      "cached": 0.123,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Nex AGI",
-      "tag": "nex-agi/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 1.4,
-      "output": 7,
-      "cached": 0.14,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -13789,6 +13741,18 @@
       "timeOfDay": false
      },
      {
+      "provider": "Morph",
+      "tag": "morph/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 1.581,
+      "output": 10.232,
+      "cached": 0.195,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "PrimaLabs",
       "tag": "primalabs/fast",
       "tier": "priority",
@@ -13820,7 +13784,7 @@
       "input": 1.65,
       "output": 8.25,
       "cached": 0.165,
-      "uptime": 96.66666666666667,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13832,7 +13796,19 @@
       "input": 1.65,
       "output": 8.25,
       "cached": 0.165,
-      "uptime": 96.66666666666667,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Io Net",
+      "tag": "io-net/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 1.7,
+      "output": 7,
+      "cached": 0.17,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -13892,7 +13868,7 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -13909,18 +13885,6 @@
       "timeOfDay": false
      },
      {
-      "provider": "Nebius",
-      "tag": "nebius/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 2,
-      "output": 10,
-      "cached": 0.2,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
       "provider": "River",
       "tag": "river",
       "tier": null,
@@ -13928,7 +13892,7 @@
       "input": 2,
       "output": 10,
       "cached": 0.2,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -14048,7 +14012,7 @@
       "input": 2.3,
       "output": 11.5,
       "cached": 0.23,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -14108,7 +14072,7 @@
       "input": 4,
       "output": 20,
       "cached": 0.2,
-      "uptime": 50,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -14160,11 +14124,47 @@
      "output": 4.4,
      "cached": 0.26,
      "from": "builder",
-     "copies": 12
+     "copies": 9
     },
-    "providers": 18,
+    "providers": 19,
     "timeOfDay": false,
     "endpoints": [
+     {
+      "provider": "Thinking Machines",
+      "tag": "thinkingmachines/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.24,
+      "output": 2,
+      "cached": 0.24,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Morph",
+      "tag": "morph/nvfp4",
+      "tier": null,
+      "quant": "nvfp4",
+      "input": 1.12,
+      "output": 4.4,
+      "cached": 0.18,
+      "uptime": null,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "DeepInfra",
+      "tag": "deepinfra/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 1.19,
+      "output": 3.74,
+      "cached": 0.221,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
      {
       "provider": "Nex AGI",
       "tag": "nex-agi/mxfp8",
@@ -14173,6 +14173,18 @@
       "input": 1.19,
       "output": 3.74,
       "cached": 0.221,
+      "uptime": null,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Wafer",
+      "tag": "wafer/us",
+      "tier": null,
+      "quant": "fp8",
+      "input": 1.2,
+      "output": 4,
+      "cached": 0.22,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -14182,6 +14194,18 @@
       "tag": "wafer/fp8",
       "tier": null,
       "quant": "fp8",
+      "input": 1.2,
+      "output": 4,
+      "cached": 0.22,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimaLabs",
+      "tag": "primalabs/mxfp4",
+      "tier": null,
+      "quant": "mxfp4",
       "input": 1.2,
       "output": 4,
       "cached": 0.22,
@@ -14203,9 +14227,21 @@
      },
      {
       "provider": "InferenceNet",
-      "tag": "inference-net/fp8",
+      "tag": "inference-net/fp4/us",
       "tier": null,
-      "quant": "fp8",
+      "quant": "fp4",
+      "input": 1.35,
+      "output": 4.2,
+      "cached": 0.21,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "InferenceNet",
+      "tag": "inference-net/fp4",
+      "tier": null,
+      "quant": "fp4",
       "input": 1.35,
       "output": 4.2,
       "cached": 0.21,
@@ -14221,42 +14257,6 @@
       "input": 1.39,
       "output": 6.5,
       "cached": 0.5,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/fp8/us",
-      "tier": null,
-      "quant": "fp8",
-      "input": 1.4,
-      "output": 4.35,
-      "cached": 0.25,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Thinking Machines",
-      "tag": "thinkingmachines/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 1.4,
-      "output": 4.4,
-      "cached": 0.26,
-      "uptime": null,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "PrimaLabs",
-      "tag": "primalabs/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 1.4,
-      "output": 4.4,
-      "cached": 0.26,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -14290,18 +14290,6 @@
       "tag": "amazon-bedrock/global",
       "tier": null,
       "quant": "unknown",
-      "input": 1.4,
-      "output": 4.4,
-      "cached": 0.26,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Nebius",
-      "tag": "nebius/fp8",
-      "tier": null,
-      "quant": "fp8",
       "input": 1.4,
       "output": 4.4,
       "cached": 0.26,
@@ -14353,7 +14341,7 @@
       "input": 1.4,
       "output": 4.4,
       "cached": 0.26,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -14404,6 +14392,18 @@
       "uptime": null,
       "status": 0,
       "timeOfDay": false
+     },
+     {
+      "provider": "Morph",
+      "tag": "morph/fast",
+      "tier": "priority",
+      "quant": "nvfp4",
+      "input": 2.8,
+      "output": 8.8,
+      "cached": 0.36,
+      "uptime": null,
+      "status": 0,
+      "timeOfDay": false
      }
     ]
    },
@@ -14419,7 +14419,7 @@
      "from": "mode",
      "copies": 9
     },
-    "providers": 16,
+    "providers": 17,
     "timeOfDay": false,
     "endpoints": [
      {
@@ -14442,6 +14442,18 @@
       "input": 0.024,
       "output": 0.144,
       "cached": 0.0012,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Wafer",
+      "tag": "wafer/fp8",
+      "tier": null,
+      "quant": "fp8",
+      "input": 0.03,
+      "output": 0.18,
+      "cached": 0.003,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -14526,7 +14538,7 @@
       "input": 0.06,
       "output": 0.36,
       "cached": 0.003,
-      "uptime": 100,
+      "uptime": null,
       "status": 0,
       "timeOfDay": false
      },
@@ -14735,7 +14747,7 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.015,
-      "uptime": null,
+      "uptime": 100,
       "status": 0,
       "timeOfDay": false
      },
@@ -14802,167 +14814,6 @@
     ]
    },
    {
-    "id": "thinkingmachines/inkling-2-small",
-    "name": "Thinking Machines: Inkling 2 Small",
-    "created": 1794261847,
-    "author": "thinkingmachines",
-    "list": {
-     "input": 0.3,
-     "output": 1,
-     "cached": 0.03,
-     "from": "mode",
-     "copies": 9
-    },
-    "providers": 10,
-    "timeOfDay": false,
-    "endpoints": [
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/flex",
-      "tier": "flex",
-      "quant": "fp4",
-      "input": 0.075,
-      "output": 0.25,
-      "cached": 0.015,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.15,
-      "output": 0.5,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Cerebras",
-      "tag": "cerebras/fp16",
-      "tier": null,
-      "quant": "fp16",
-      "input": 0.19,
-      "output": 1.5,
-      "cached": null,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Reka",
-      "tag": "reka",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "DigitalOcean",
-      "tag": "digitalocean",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": null,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Fireworks",
-      "tag": "fireworks",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": null,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "PrimeIntellect",
-      "tag": "primeintellect/fast",
-      "tier": "priority",
-      "quant": "fp4",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.06,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "DeepInfra",
-      "tag": "deepinfra/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Modal",
-      "tag": "modal/nvfp4",
-      "tier": null,
-      "quant": "nvfp4",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Nebius",
-      "tag": "nebius/fp4",
-      "tier": null,
-      "quant": "fp4",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.06,
-      "uptime": null,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Together",
-      "tag": "together",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "Cloudflare",
-      "tag": "cloudflare",
-      "tier": null,
-      "quant": "unknown",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.0001,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     }
-    ]
-   },
-   {
     "id": "amazon/ergo-1.0",
     "name": "Amazon Ergo",
     "created": 1796147413,
@@ -14990,6 +14841,30 @@
       "timeOfDay": false
      },
      {
+      "provider": "InferenceNet",
+      "tag": "inference-net/mxfp4/us",
+      "tier": null,
+      "quant": "mxfp4",
+      "input": 0.9,
+      "output": 2.1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "InferenceNet",
+      "tag": "inference-net/mxfp4",
+      "tier": null,
+      "quant": "mxfp4",
+      "input": 0.9,
+      "output": 2.1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
       "provider": "Doubleword",
       "tag": "doubleword/mxfp4/eu",
       "tier": null,
@@ -15009,30 +14884,6 @@
       "input": 0.9,
       "output": 2.7,
       "cached": 0.0297,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/mxfp4/us",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 0.9,
-      "output": 3,
-      "cached": 0.03,
-      "uptime": 100,
-      "status": 0,
-      "timeOfDay": false
-     },
-     {
-      "provider": "InferenceNet",
-      "tag": "inference-net/mxfp4",
-      "tier": null,
-      "quant": "mxfp4",
-      "input": 0.9,
-      "output": 3,
-      "cached": 0.03,
       "uptime": 100,
       "status": 0,
       "timeOfDay": false
@@ -15122,88 +14973,237 @@
       "timeOfDay": false
      }
     ]
+   },
+   {
+    "id": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "created": 1794261847,
+    "author": "thinkingmachines",
+    "list": {
+     "input": 0.3,
+     "output": 1,
+     "cached": 0.03,
+     "from": "mode",
+     "copies": 8
+    },
+    "providers": 9,
+    "timeOfDay": false,
+    "endpoints": [
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/flex",
+      "tier": "flex",
+      "quant": "fp4",
+      "input": 0.075,
+      "output": 0.25,
+      "cached": 0.015,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.15,
+      "output": 0.5,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Cerebras",
+      "tag": "cerebras/fp16",
+      "tier": null,
+      "quant": "fp16",
+      "input": 0.19,
+      "output": 1.5,
+      "cached": null,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Reka",
+      "tag": "reka",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "DigitalOcean",
+      "tag": "digitalocean",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Fireworks",
+      "tag": "fireworks",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "PrimeIntellect",
+      "tag": "primeintellect/fast",
+      "tier": "priority",
+      "quant": "fp4",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.06,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "DeepInfra",
+      "tag": "deepinfra/fp4",
+      "tier": null,
+      "quant": "fp4",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Modal",
+      "tag": "modal/nvfp4",
+      "tier": null,
+      "quant": "nvfp4",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Together",
+      "tag": "together",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.03,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     },
+     {
+      "provider": "Cloudflare",
+      "tag": "cloudflare",
+      "tier": null,
+      "quant": "unknown",
+      "input": 0.3,
+      "output": 1,
+      "cached": 0.0001,
+      "uptime": 100,
+      "status": 0,
+      "timeOfDay": false
+     }
+    ]
    }
   ]
  },
  "gpu": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "skus": [
    {
     "sku": "H100",
-    "offers": 25,
-    "gpus": 46,
-    "verifiedShare": 0.8,
-    "min": 1.734,
-    "p25": 2.162,
-    "median": 2.668,
-    "p75": 3.202,
-    "max": 3.819
+    "offers": 23,
+    "gpus": 51,
+    "verifiedShare": 0.783,
+    "min": 1.939,
+    "p25": 2.135,
+    "median": 2.534,
+    "p75": 2.672,
+    "max": 3.955
    },
    {
     "sku": "H200",
-    "offers": 73,
-    "gpus": 199,
-    "verifiedShare": 0.863,
-    "min": 1.614,
+    "offers": 79,
+    "gpus": 195,
+    "verifiedShare": 0.873,
+    "min": 3.068,
     "p25": 3.469,
-    "median": 3.815,
-    "p75": 4.153,
+    "median": 3.869,
+    "p75": 4.212,
     "max": 5.264
    },
    {
     "sku": "B200",
-    "offers": 27,
-    "gpus": 94,
-    "verifiedShare": 0.815,
-    "min": 7.501,
+    "offers": 37,
+    "gpus": 138,
+    "verifiedShare": 0.811,
+    "min": 6.064,
     "p25": 7.501,
-    "median": 7.503,
-    "p75": 7.813,
-    "max": 9.065
+    "median": 7.611,
+    "p75": 8.128,
+    "max": 15.007
    },
    {
     "sku": "B300",
-    "offers": 43,
-    "gpus": 167,
-    "verifiedShare": 0.605,
+    "offers": 46,
+    "gpus": 181,
+    "verifiedShare": 0.609,
     "min": 6.876,
-    "p25": 8.128,
-    "median": 8.76,
-    "p75": 9.97,
-    "max": 13.003
+    "p25": 8.129,
+    "median": 8.758,
+    "p75": 9.939,
+    "max": 11.876
    },
    {
     "sku": "A100",
     "offers": 129,
-    "gpus": 290,
-    "verifiedShare": 0.698,
+    "gpus": 286,
+    "verifiedShare": 0.767,
     "min": 0.267,
-    "p25": 0.615,
-    "median": 0.735,
-    "p75": 0.954,
-    "max": 1.593
+    "p25": 0.548,
+    "median": 0.792,
+    "p75": 0.937,
+    "max": 1.46
    },
    {
     "sku": "L40S",
-    "offers": 30,
-    "gpus": 104,
-    "verifiedShare": 0.467,
+    "offers": 24,
+    "gpus": 83,
+    "verifiedShare": 0.25,
     "min": 0.467,
     "p25": 0.467,
-    "median": 0.671,
-    "p75": 0.735,
-    "max": 0.87
+    "median": 0.641,
+    "p75": 0.734,
+    "max": 0.802
    },
    {
     "sku": "RTX 5090",
     "offers": 64,
-    "gpus": 88,
-    "verifiedShare": 0.516,
-    "min": 0.309,
-    "p25": 0.468,
-    "median": 0.553,
-    "p75": 0.668,
-    "max": 0.87
+    "gpus": 106,
+    "verifiedShare": 0.625,
+    "min": 0.388,
+    "p25": 0.471,
+    "median": 0.602,
+    "p75": 0.673,
+    "max": 0.868
    }
   ]
  },
@@ -22201,12 +22201,12 @@
   ]
  },
  "power": {
-  "asOf": "2026-12-24",
-  "realTimeLatest": 10.88,
-  "realTimeAvg": 24.45,
-  "realTimeMin": 7.24,
-  "realTimeMax": 57.3,
-  "dayAheadAvg": 27.88
+  "asOf": "2026-12-25",
+  "realTimeLatest": -5.17,
+  "realTimeAvg": 12.96,
+  "realTimeMin": -5.78,
+  "realTimeMax": 27.89,
+  "dayAheadAvg": 9.37
  },
  "twse": {
   "month": "2026-11",
